@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="aaaa0dd5-80ba-4840-b199-28c434b421af">
+  <producedTypes>
+    <selectionType typeId="05d23390-a093-412e-9454-cc8fc928a481" valueTypeId="e07347cd-365c-406e-ad2b-9b987106079c"/>
+    <listType typeId="a02dd43e-2179-4d2e-b197-198308400490" valueTypeId="dcb1097d-d4ef-4fe3-b252-bbecc2c24791"/>
+    <managerType typeId="addf7e6e-ddbe-42d8-838b-37fc186aa6cf" valueTypeId="44c1fd22-87ee-46f2-935b-2f0159c41aac"/>
+    <recordSetType typeId="b30b1856-bf12-4e17-9dae-50427b9e0d1e" valueTypeId="9940d389-36aa-4fc9-a376-e3351d42e464"/>
+    <recordKeyType typeId="d7590ebd-6e9e-4509-9074-b6a5919438dc" valueTypeId="f8365d91-ffa8-4567-8d66-10c90738cc09"/>
+    <recordType typeId="99901c62-ccae-449c-bf5d-2db605fc6407" valueTypeId="894e6d18-6a26-4cd9-9719-a8f052bc4788"/>
+    <recordManagerType typeId="44b99755-6351-4433-a26b-8d11708f48c9" valueTypeId="96389e24-035d-491f-a5e3-ba2074f58ba2"/>
+  </producedTypes>
+  <name>OData4_ПовторыЗапросов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Повторяемые запросы OData4</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="a60e2e18-d8cc-4304-8f69-68f9503d1073">
+    <name>Отпечаток</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отпечаток запроса (SHA-256)</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>64</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="45401453-7f1e-4dc2-ab41-0b29973894e8">
+    <name>Метод</name>
+    <synonym>
+      <key>ru</key>
+      <value>Метод</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="cea3936e-a862-4066-9d4a-f2f425a30aef">
+    <name>Путь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Путь</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1024</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="8c789f80-0ec9-458e-b802-989e13af63e1">
+    <name>Статус</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус ответа</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="e3a93f1f-88e5-434d-a49c-b1df4c8e2338">
+    <name>Заголовки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заголовки ответа (JSON)</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="2c11af3c-9f02-408e-acba-a7e4ded300ed">
+    <name>Тело</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тело ответа</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="1930f062-5c2a-44d3-a158-e1ff5dbd3947">
+    <name>Записан</name>
+    <synonym>
+      <key>ru</key>
+      <value>Записан (UTC)</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="839be5de-6a11-48a8-857a-cbe1bd7a0b8e">
+    <name>Срок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Срок хранения (UTC)</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="cd07f65b-66ae-433e-bb07-81140d8cdb94">
+    <name>Субъект</name>
+    <synonym>
+      <key>ru</key>
+      <value>Субъект</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="4c09c016-f80b-4d12-a38a-d3bfe0243300">
+    <name>Ключ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ключ (SHA-256 заголовка и ключа)</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>64</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

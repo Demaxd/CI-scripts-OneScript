@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:HTTPService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ffb6bb6d-09f5-4bf1-b97d-d248e8a548fd">
+  <name>OData4T</name>
+  <rootURL>odatat</rootURL>
+  <reuseSessions>AutoUse</reuseSessions>
+  <sessionMaxAge>20</sessionMaxAge>
+  <urlTemplates uuid="4f2887dc-60e3-43bb-b137-fd0665d6958d">
+    <name>Все</name>
+    <template>/*</template>
+    <methods uuid="fb0feae0-6a5e-46da-8f1b-b66e63812d55">
+      <name>GET</name>
+      <handler>ВсеGET</handler>
+    </methods>
+    <methods uuid="3c6e5d18-49b2-4f7a-8c51-2ab9d0e7f461">
+      <name>OPTIONS</name>
+      <httpMethod>OPTIONS</httpMethod>
+      <handler>ВсеOPTIONS</handler>
+    </methods>
+    <methods uuid="7a7fe340-6706-4c7a-9293-f3be800234f8">
+      <name>POST</name>
+      <httpMethod>POST</httpMethod>
+      <handler>ВсеPOST</handler>
+    </methods>
+    <methods uuid="873e6e78-9e9a-4994-9780-74e2a6839784">
+      <name>PUT</name>
+      <httpMethod>PUT</httpMethod>
+      <handler>ВсеPUT</handler>
+    </methods>
+    <methods uuid="433d2a9e-9090-46e9-bd1e-be5b025d8434">
+      <name>PATCH</name>
+      <httpMethod>PATCH</httpMethod>
+      <handler>ВсеPATCH</handler>
+    </methods>
+    <methods uuid="0fe0f8d6-c897-4aa0-8ffb-e8a89b10c22f">
+      <name>MERGE</name>
+      <httpMethod>MERGE</httpMethod>
+      <handler>ВсеMERGE</handler>
+    </methods>
+    <methods uuid="58dcb3b7-ca82-4ad2-8e07-75f611a20df3">
+      <name>DELETE</name>
+      <httpMethod>DELETE</httpMethod>
+      <handler>ВсеDELETE</handler>
+    </methods>
+  </urlTemplates>
+</mdclass:HTTPService>

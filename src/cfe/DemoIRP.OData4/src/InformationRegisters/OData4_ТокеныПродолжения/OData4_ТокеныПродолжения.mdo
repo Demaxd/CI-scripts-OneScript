@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c9fa7c66-113c-4bf1-8b5d-9e8532b6b315">
+  <producedTypes>
+    <selectionType typeId="d143f0a3-836c-497e-adc2-a0da9eaf9b96" valueTypeId="ac04b968-8289-4324-aefe-d6223dbbada1"/>
+    <listType typeId="86c5e076-1f4f-4e37-b095-2e25be91e822" valueTypeId="fab433f0-37ae-41ad-8b2e-45b36e6b59f3"/>
+    <managerType typeId="e428f061-2df3-46f1-bf96-d8cd52e45314" valueTypeId="b35cc74a-2f6a-41e8-9b5c-c33da63aed63"/>
+    <recordSetType typeId="44fac482-76d1-4961-b880-4ed31a298922" valueTypeId="8c99ad41-2198-4302-b025-5851e77892f2"/>
+    <recordKeyType typeId="b4d0b088-5df2-4814-8139-9e66db51987b" valueTypeId="7497ff8b-a782-4bd1-8e1e-b63e5e454a61"/>
+    <recordType typeId="84633e20-cffa-4c5e-992b-1fe98e364998" valueTypeId="046dfc7e-3c3e-4242-bb47-38f55feb3c57"/>
+    <recordManagerType typeId="b3740378-e193-4201-8e7c-f9782ef7f6fb" valueTypeId="b54a6d6d-bcc4-4018-a5b2-b0425a541080"/>
+  </producedTypes>
+  <name>OData4_ТокеныПродолжения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Токены продолжения OData4</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="caf20fd4-3c1e-4099-988f-4d84f9097a81">
+    <name>ХешТокена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Хеш токена</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>64</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="bfeea8a8-2a91-4b9d-8435-ab195746be4e">
+    <name>Профиль</name>
+    <synonym>
+      <key>ru</key>
+      <value>Профиль</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.OData4_Профили</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="c2d31efb-f61e-476d-ab9f-977eca465763">
+    <name>Набор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Набор</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>255</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="95dc8b4f-7c7e-49f5-b1ea-7ad567e5b0d9">
+    <name>Параметры</name>
+    <synonym>
+      <key>ru</key>
+      <value>Параметры</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="47149622-8ac5-4b2f-bfd0-9bee5ca05cd7">
+    <name>Срок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Срок (UTC)</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="dc944286-a7b2-4236-9b76-b366b99fe740">
+    <name>Использован</name>
+    <synonym>
+      <key>ru</key>
+      <value>Использован</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="a6bc569a-f8d4-4bc2-a469-1932cfa0652e">
+    <name>ХешКлюча</name>
+    <synonym>
+      <key>ru</key>
+      <value>Хеш ключа</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>64</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

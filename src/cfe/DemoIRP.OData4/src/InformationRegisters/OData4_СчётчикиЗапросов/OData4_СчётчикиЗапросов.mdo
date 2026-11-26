@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="61ced6e1-e88f-46d7-81da-018daa67529b">
+  <producedTypes>
+    <selectionType typeId="ecfe4fc8-ec81-46c2-9f46-904ef0017b0a" valueTypeId="2ce35e72-f590-446c-946d-27ecfcb0305e"/>
+    <listType typeId="26e33fb9-1b8f-4c80-8ff0-ae891eecb33b" valueTypeId="21485c0d-47f9-4d80-a0a8-c60e458309a2"/>
+    <managerType typeId="d83354bf-1836-4fee-bf15-d24ca0694650" valueTypeId="75fba9a5-2be4-45c5-bc56-c7296138f1c7"/>
+    <recordSetType typeId="725b6fb4-a312-4163-b744-a5363048e02b" valueTypeId="dc348f05-ba3f-4631-8ac4-49c63e9ec634"/>
+    <recordKeyType typeId="abb90d57-442d-470c-8cec-774eebb67a94" valueTypeId="5f429b69-0efa-4073-86c0-ecfc53480377"/>
+    <recordType typeId="edc6e05f-90ad-4972-b2e7-d3df2831e043" valueTypeId="c19dd71b-530f-4b41-a34d-df3d6f0378eb"/>
+    <recordManagerType typeId="29b009e5-e877-4311-9bbe-923cf9dc0d00" valueTypeId="b9fed8cb-51b6-41f5-84e4-a08067852d40"/>
+  </producedTypes>
+  <name>OData4_СчётчикиЗапросов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Счётчики запросов OData4</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="2182e90f-3bb9-4ed0-af56-31704da9c172">
+    <name>Число</name>
+    <synonym>
+      <key>ru</key>
+      <value>Число запросов</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="bbec0351-ba0c-4562-bbf5-4ff8487e72aa">
+    <name>Субъект</name>
+    <synonym>
+      <key>ru</key>
+      <value>Субъект</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="8bfe3028-7aa1-4785-b022-273ccb9bb066">
+    <name>Правило</name>
+    <synonym>
+      <key>ru</key>
+      <value>Правило</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>30</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="9b467828-5abe-427d-9985-aca7ba2dea10">
+    <name>НачалоОкна</name>
+    <synonym>
+      <key>ru</key>
+      <value>Начало окна (с)</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

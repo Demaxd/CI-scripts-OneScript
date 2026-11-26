@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="79d51c51-cea6-4f90-932d-d715348e5357">
+  <name>OData4_РазборТелNative</name>
+  <server>true</server>
+</mdclass:CommonModule>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f6556c50-5a49-4656-80f1-f1f9e2f47611">
+  <name>OData4_Компонента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Компонента OData4Native</value>
+  </synonym>
+  <templateType>AddIn</templateType>
+</mdclass:CommonTemplate>

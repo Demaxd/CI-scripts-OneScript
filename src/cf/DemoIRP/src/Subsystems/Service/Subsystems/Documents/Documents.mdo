@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bd08bb52-0382-4422-bcd8-062cba00707c">
+  <name>Documents</name>
+  <synonym>
+    <key>de</key>
+    <value>Dokumente</value>
+  </synonym>
+  <synonym>
+    <key>tr</key>
+    <value>Evrakları</value>
+  </synonym>
+  <synonym>
+    <key>en</key>
+    <value>Documents</value>
+  </synonym>
+  <synonym>
+    <key>fr</key>
+    <value>Documents</value>
+  </synonym>
+  <synonym>
+    <key>ru</key>
+    <value>Документы</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Document.CashPayment</content>
+  <content>Document.CashReceipt</content>
+  <content>Document.PriceList</content>
+  <content>Document.ManualRegisterEntry</content>
+  <content>CommonCommand.AttachedFiles</content>
+  <parentSubsystem>Subsystem.Service</parentSubsystem>
+</mdclass:Subsystem>

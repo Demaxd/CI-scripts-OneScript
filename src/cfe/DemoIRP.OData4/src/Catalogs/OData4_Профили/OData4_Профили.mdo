@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e2fd59cc-75bb-4a84-b8eb-df5dfc6333a8">
+  <producedTypes>
+    <objectType typeId="b6153836-e538-4b3e-bd17-75c634110bed" valueTypeId="fd5ff474-eb11-4214-bd6d-f6d83efd34af"/>
+    <refType typeId="d1b69c66-c590-461d-80ad-4373c4f89d7c" valueTypeId="bc3fe774-f885-4005-9d96-f5a0f8d78e04"/>
+    <selectionType typeId="bc3a7dc4-b841-4fce-acdf-877f2dc166ad" valueTypeId="27f10cd1-4c7a-4514-9139-522d894f415b"/>
+    <listType typeId="5254e2a6-9a87-4fdc-a228-e24eaee1066f" valueTypeId="bfd1fa7c-3d0a-4bd1-b254-1ddd734659ee"/>
+    <managerType typeId="41337e86-098d-4ac2-a326-e321ddcbca9b" valueTypeId="b004ccaf-831e-4edd-9cdc-d7eb855e18ab"/>
+  </producedTypes>
+  <name>OData4_Профили</name>
+  <synonym>
+    <key>ru</key>
+    <value>Профили OData4</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.OData4_Профили.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="ab325d43-7f48-4ca5-8f0c-38f8879d1746">
+    <name>РазмерСтраницы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Размер страницы</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+  <attributes uuid="58e95c57-15f6-476b-a782-f3415b7f84a0">
+    <name>НаибольшийTop</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наибольший $top</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+  <attributes uuid="990f7889-4244-459f-b127-3226de9c682b">
+    <name>ГлубинаExpand</name>
+    <synonym>
+      <key>ru</key>
+      <value>Глубина $expand</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+  <attributes uuid="94b466a0-d34b-46c4-b13b-5708988a18f5">
+    <name>ШаговApply</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шагов $apply</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+  <attributes uuid="f427adad-617b-4c8a-a5c0-76cd19fcda90">
+    <name>СложностьФильтра</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сложность $filter (узлов)</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+  <attributes uuid="99eb51f8-d0cf-41f2-b2cf-0f40213a5543">
+    <name>ОперацийBatch</name>
+    <synonym>
+      <key>ru</key>
+      <value>Операций в $batch</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+  <tabularSections uuid="c8b37c20-2716-4a01-9a5a-5064a3467ab4">
+    <producedTypes>
+      <objectType typeId="99b52795-e1d8-4224-8d13-13e62eef0ace" valueTypeId="a240dec3-1130-43a1-a87a-a00fa9e1f3af"/>
+      <rowType typeId="f791f69d-3994-4ca0-8211-76c632aced6a" valueTypeId="4b51c08a-8b07-4ede-8b08-14631727831f"/>
+    </producedTypes>
+    <name>Права</name>
+    <synonym>
+      <key>ru</key>
+      <value>Права</value>
+    </synonym>
+    <attributes uuid="7fd3eb09-ee1a-41c1-a1c6-3fa1781e69f7">
+      <name>Объект</name>
+      <synonym>
+        <key>ru</key>
+        <value>Объект</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>255</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="32572b05-b27d-4e5d-aa10-0f24527030d7">
+      <name>Операция</name>
+      <synonym>
+        <key>ru</key>
+        <value>Операция</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>30</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="7cba1029-9a15-4fbd-85c9-d24412e269b3">
+      <name>Разрешено</name>
+      <synonym>
+        <key>ru</key>
+        <value>Разрешено</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="fb6be1ac-2c35-406b-95be-e4eba37d87b1">
+    <producedTypes>
+      <objectType typeId="745de127-20cf-45f9-98f8-7461dec094e7" valueTypeId="8b314a57-3327-438c-ad02-1b5482709465"/>
+      <rowType typeId="cf190e6e-2972-44aa-aee0-89391e451b8e" valueTypeId="33e144b7-69b9-4355-a3c7-0570a3cbb666"/>
+    </producedTypes>
+    <name>ИсключённыеПоля</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исключённые поля</value>
+    </synonym>
+    <attributes uuid="5583a5fb-75eb-4d13-87a3-081cb5e87b67">
+      <name>Объект</name>
+      <synonym>
+        <key>ru</key>
+        <value>Объект</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>255</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="8bca060d-e6c3-4188-b938-7e47a1c4bc89">
+      <name>ТабличнаяЧасть</name>
+      <synonym>
+        <key>ru</key>
+        <value>Табличная часть</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>150</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="0ca94d0c-f05c-4972-b6f0-d702a26fdb90">
+      <name>Поле</name>
+      <synonym>
+        <key>ru</key>
+        <value>Поле</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>150</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="80ed8c41-f226-4fb3-9e74-bcb0dca3c9f6">
+    <producedTypes>
+      <objectType typeId="11be8236-f4c7-4ffc-be8e-9197bd81a596" valueTypeId="3adffcdb-c7ef-41ce-a81b-0a72fdb46f6f"/>
+      <rowType typeId="9a79a400-31bd-4edb-afeb-4d541d00376c" valueTypeId="ec8e5b28-cc26-4a86-83f6-9f6b523013b2"/>
+    </producedTypes>
+    <name>ОтборыОбъектов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отборы объектов</value>
+    </synonym>
+    <attributes uuid="9695349d-f2f8-4aad-b449-0467ba8f8a1f">
+      <name>Объект</name>
+      <synonym>
+        <key>ru</key>
+        <value>Объект</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>255</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="8ed6e492-8bdf-4540-a48e-9018c41a3b60">
+      <name>Выражение</name>
+      <synonym>
+        <key>ru</key>
+        <value>Выражение $filter</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="f02b247c-5d62-4786-9497-bc0bb7996e46">
+    <producedTypes>
+      <objectType typeId="e146df25-318f-4ca4-907a-b17be89354e4" valueTypeId="36ea5308-2c74-4164-bd0c-6dd207c4fcd6"/>
+      <rowType typeId="f185f784-221e-42af-a314-e8d9e7b17f88" valueTypeId="4daed660-ada2-4710-81af-c6c6701e7cd5"/>
+    </producedTypes>
+    <name>ОтборыШаблоны</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отборы-шаблоны</value>
+    </synonym>
+    <attributes uuid="92b733f1-c41f-48ed-b0af-de3596c01bf6">
+      <name>Реквизит</name>
+      <synonym>
+        <key>ru</key>
+        <value>Реквизит</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>150</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="b4b1172e-b99a-4855-9555-f9326a4754fe">
+      <name>ТипЗначения</name>
+      <synonym>
+        <key>ru</key>
+        <value>Тип значения (полное имя объекта метаданных)</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>255</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="9a921a32-1fda-482a-b555-ced4aa2117b7">
+      <name>ИдентификаторЗначения</name>
+      <synonym>
+        <key>ru</key>
+        <value>Идентификатор значения (GUID)</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>36</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="eae5c5b6-ec23-419c-b831-38f0d5db875b">
+    <producedTypes>
+      <objectType typeId="40f74977-d62e-45cd-a7fd-3d6a3a285d2d" valueTypeId="67322c97-f4a2-495b-b16f-939c5a4ed217"/>
+      <rowType typeId="92b8e09c-6512-4ec6-97b9-da2afa8b17b0" valueTypeId="65b44393-6d29-43b7-a9ba-422ff3d97cf0"/>
+    </producedTypes>
+    <name>ЛимитыЧастоты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Лимиты частоты</value>
+    </synonym>
+    <attributes uuid="a8ae80e5-2bb4-4699-896f-9a8762c2de69">
+      <name>Запросов</name>
+      <synonym>
+        <key>ru</key>
+        <value>Запросов</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="5745ca93-dc70-4e2a-883c-b5b67dff3149">
+      <name>Секунд</name>
+      <synonym>
+        <key>ru</key>
+        <value>Секунд</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Catalog>

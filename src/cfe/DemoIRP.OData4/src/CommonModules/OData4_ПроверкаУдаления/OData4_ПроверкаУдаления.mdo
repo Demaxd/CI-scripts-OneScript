@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="821c9ef6-902d-46e3-a8e9-45127f32d49d">
+  <name>OData4_ПроверкаУдаления</name>
+  <server>true</server>
+</mdclass:CommonModule>

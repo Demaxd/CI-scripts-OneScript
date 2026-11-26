@@ -1,0 +1,891 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1c535053-0ee6-41ef-914e-e44479016416">
+  <producedTypes>
+    <selectionType typeId="23106664-d5f9-4ea4-a245-056b759a0f08" valueTypeId="bf5514b1-ef1a-48e0-a454-26b13a971d67"/>
+    <listType typeId="59c84613-d928-4e87-8a50-aaa918d6c59f" valueTypeId="f387a921-0755-4247-a720-d2678f80bdf6"/>
+    <managerType typeId="d2d84cfd-0c6e-4c5a-8389-65133833ab9f" valueTypeId="f77c7ed8-4b98-4da0-abdb-2fa684ac672c"/>
+    <recordSetType typeId="abd87de8-5c34-4529-9f34-9e9290c467ae" valueTypeId="09829713-5ad5-4587-9dca-6f9cf928d1e4"/>
+    <recordKeyType typeId="fc3fb6da-0864-447a-a45f-a6670cca78b2" valueTypeId="cdc20c91-4cb3-441e-8a60-80ea2a16c832"/>
+    <recordType typeId="287462c1-30d9-48fe-b79e-98ddee86b848" valueTypeId="80fce042-8bd5-4a91-a521-8b7c5a084892"/>
+    <recordManagerType typeId="2d31fee7-f66b-46b3-8e35-8320eada1a01" valueTypeId="bd4b7718-0784-4e55-b96d-d5a161b9943e"/>
+  </producedTypes>
+  <name>OData4_Настройки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки OData4</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="b24e4bdb-202b-4868-895d-ab9731fb1a64">
+    <name>ИспользоватьКомпонентуДляРазбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>[Экспериментально] Использовать внешнюю компоненту для разбора</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="7b854832-8477-4607-8602-26613b4228f9">
+    <name>СверкаДвижков</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сверка движков</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="1fedca38-491f-4c34-9a31-978edfb8dd96">
+    <name>РежимПримененияПрофиля</name>
+    <synonym>
+      <key>ru</key>
+      <value>Режим применения профиля</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>30</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="6e73bbfa-8357-43a6-8890-76cbb961f978">
+    <name>РежимПравСлужебногоПользователя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Режим прав служебного пользователя</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>30</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="2cbd3cb2-aa64-4abd-8b79-04d6e706d108">
+    <name>СтрогийРежимBasic</name>
+    <synonym>
+      <key>ru</key>
+      <value>Строгий режим Basic</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="a818ca3c-547c-4b39-8f58-047d7d7d4cd2">
+    <name>СлужебныеПользователи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Служебные пользователи odatat</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="3bd2cd79-82ad-4f50-a9ae-5c2511b13d30">
+    <name>ТокеныПродолжения</name>
+    <synonym>
+      <key>ru</key>
+      <value>[Экспериментально] Токены продолжения</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="ad4f2666-581a-426f-a099-dea17066af04">
+    <name>СрокЖизниТокеновПродолжения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Срок жизни токенов продолжения (с)</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="1c55c2f6-53bb-4d40-a6d8-fb6f35ecfb9a">
+    <name>ЗаголовокАдресаКлиента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заголовок адреса клиента</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="7e016f71-e110-48cf-b4ad-ebc292c02c04">
+    <name>ДоверятьЗаголовкуАдресаКлиента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Доверять заголовку адреса клиента</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="39e0c34a-d1cd-4342-afaf-228117e7cf01">
+    <name>ВерсияНастроек</name>
+    <synonym>
+      <key>ru</key>
+      <value>Версия настроек</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="4f0f1b38-d40e-4e6b-9e63-772918b52520">
+    <name>УровеньЖурнала</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уровень журнала</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="998d46b7-0b6d-43a1-b6e0-56318cfe5727">
+    <name>РежимЗаписиЖурнала</name>
+    <synonym>
+      <key>ru</key>
+      <value>Режим записи журнала</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="9102a4a8-db0b-4185-a8a0-d50108753bc7">
+    <name>РазмерПачкиЖурнала</name>
+    <synonym>
+      <key>ru</key>
+      <value>Размер пачки журнала</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="a82850b8-1360-409f-a930-1512feaea80d">
+    <name>ИнтервалПачкиЖурнала</name>
+    <synonym>
+      <key>ru</key>
+      <value>Интервал пачки журнала, с</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="c29ded47-a1b9-4be2-962d-30b56b7420bc">
+    <name>ДублироватьЖурналВЖурналРегистрации</name>
+    <synonym>
+      <key>ru</key>
+      <value>[Экспериментально] Дублировать в журнал регистрации</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="5ab455b0-0370-4559-bc7e-08da58093bdc">
+    <name>СохранятьПараметрыЗапроса</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сохранять параметры запроса</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="b0cca676-0ac1-4630-896b-21ac146aa989">
+    <name>СохранятьТекстОшибки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сохранять текст ошибки</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="790d3aa8-4092-473b-92c4-a2969b3899b0">
+    <name>СрокХраненияЖурнала</name>
+    <synonym>
+      <key>ru</key>
+      <value>Срок хранения журнала, дней</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="08dcfa15-8f77-4528-926d-d2a94afadef8">
+    <name>ИсточникиCORS</name>
+    <synonym>
+      <key>ru</key>
+      <value>Источники CORS</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="b3a84d7c-cdf3-4668-b8d5-8dcedefe74ad">
+    <name>РежимДат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Режим дат</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="089e7e72-d1ec-4f7e-9b55-e0df18440a24">
+    <name>РазрешитьФизическоеУдаление</name>
+    <synonym>
+      <key>ru</key>
+      <value>Разрешить физическое удаление по профилю</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="d0e8a6aa-38e8-4a5d-8b29-c28aea7c445c">
+    <name>АдресПубликации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Адрес публикации</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="056b9829-73d0-4fe8-954b-364a1279818b">
+    <name>АдресПубликацииТокенов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Адрес публикации токенов</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="f8770a33-c784-4060-90a3-efe8840bbf81">
+    <name>ПроверятьЗаполнение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Проверять заполнение перед записью</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="73d553b0-fe34-453e-865c-cebd19945faa">
+    <name>ТребоватьIfMatch</name>
+    <synonym>
+      <key>ru</key>
+      <value>Требовать If-Match</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="ee980417-b87b-47b5-87e5-ec4327de31da">
+    <name>РежимПроведения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Режим проведения без параметра</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="0714a029-3af1-47ff-be16-846376619cbf">
+    <name>ЯвныеФлажки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Явно записанные флажки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="5ed8c4fd-f3ec-4611-bf5b-1e3fe63105d4">
+    <name>ОтвергатьНеизвестныеСвойства</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отвергать неизвестные свойства при записи</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="6cd3b6fe-f4f9-4d75-8749-742a0f507176">
+    <name>СубконтоВНаборахЗаписей</name>
+    <synonym>
+      <key>ru</key>
+      <value>Субконто в строках регистров бухгалтерии</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="e36855e2-4b51-482b-8dd5-b03eae5ec8f9">
+    <name>НаибольшееЧислоОперацийBatch</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наибольшее число операций в $batch</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="c8e0eba0-1e55-4292-9946-ad5f8f10e4f4">
+    <name>НаибольшийРазмерBatchМБ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наибольший размер $batch, МБ</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="42a8704a-444c-4196-bcae-1410a5a46b30">
+    <name>РежимВыдачи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выдача JSON</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="484004f2-7cd7-4eed-bae4-5b889323d94f">
+    <name>РежимРазбораТел</name>
+    <synonym>
+      <key>ru</key>
+      <value>Разбор тел</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="c1f1b53d-6ad6-42eb-b281-2eeefe04a724">
+    <name>РежимМетаданных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вывод $metadata</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="9e97dd77-6e59-47c5-8e7c-2d7b27c14d45">
+    <name>КэшМетаданных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Кэш $metadata между сеансами</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="051fe5e1-6851-40fc-b8eb-1c3cec82bd36">
+    <name>ПроверкаКонфигурации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Проверка изменений конфигурации</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="af099224-f91c-4eff-ac65-2943ce59e849">
+    <name>ВыдачаКоллекций</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выдача коллекций</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="b303bc25-55e0-4fb8-8026-1a9383492e55">
+    <name>РазмерПорцииВыдачи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Размер порции выдачи одним ответом</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>6</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="67d9a8ed-3e11-4bcc-af77-bee91b9f7b86">
+    <name>НаибольшееЧислоСтрокОтвета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наибольшее число строк одним ответом</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="bb5f14ea-e4c1-4a65-bd3a-0b6c46e69b1a">
+    <name>ЧислоДоверенныхПрокси</name>
+    <synonym>
+      <key>ru</key>
+      <value>Число доверенных прокси</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>2</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="0ff6b867-8527-4f0a-92f6-2785b1bd299d">
+    <name>РазрешитьBasicСлужебнымУчёткам</name>
+    <synonym>
+      <key>ru</key>
+      <value>Разрешить Basic служебным учёткам</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="de27900c-91e4-43f6-87b9-397ff59ff3a7">
+    <name>ЖурналОтказовВхода</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отказы входа в журнале</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="6d702f0d-e9ff-4af0-81fb-65efdd24acef">
+    <name>ПроверкаСсылокЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Проверка ссылок в теле записи</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="86fde08b-6259-4c65-876f-c42c55356f33">
+    <name>КлючПриСоздании</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ref_Key при создании</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="fc50cd53-48e0-4e5d-8e41-08dca1bba424">
+    <name>СрокПовторовЗапросов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Срок хранения ответов повторяемых запросов, ч</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="4f8451b8-ed18-45c8-873e-714597bb671a">
+    <name>ПодробныеОшибкиЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Подробные ошибки записи клиенту</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="be4876cb-bd39-465a-ba95-0b1f3333d57d">
+    <name>ПоискСсылокПриУдалении</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поиск ссылок при физическом удалении</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="3f94d0c1-6298-4083-9f36-428383ab7c0a">
+    <name>НаибольшееЧислоРаскрытий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наибольшее число раскрытий $expand</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="02d7db01-7f4e-4ab3-a87b-8c1925742c4c">
+    <name>НаибольшееЧислоЭлементовIn</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наибольшее число элементов списка in</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="c1702ce7-48f0-4cbf-80d1-3199db24cefa">
+    <name>НаибольшееЧислоЭлементовOrderby</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наибольшее число элементов $orderby</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="7a4cdc3f-8309-4a04-ba00-08b7e084b9f6">
+    <name>НаибольшаяДлинаСтроковогоЛитерала</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наибольшая длина строкового литерала</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="738d4c0a-2b11-4afa-ac04-6e28ff06f84f">
+    <name>НаибольшаяСложностьВыражения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наибольшая сложность выражения, узлов</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="82fb201b-34ab-492d-93cd-5c74759b017d">
+    <name>СохранятьСубконтоНаборов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сохранять субконто при изменении наборов движений</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+</mdclass:InformationRegister>

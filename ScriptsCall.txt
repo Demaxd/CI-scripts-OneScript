@@ -1,0 +1,26 @@
+EDT to XML:
+oscript .ci/scripts/build/edt-export.os --src src/cf/DemoIRP --xml build/xml/DemoIRP --workspace build/edt_WS/DemoIRP --edt-cli "C:/Users/1dema/AppData/Local/1C/1cedtstart/installations/1C_EDT (Lite) 2026.2/1cedt/1cedtcli.exe"
+oscript .ci/scripts/build/edt-export.os --src src/cfe/DemoIRP.OData4 --xml build/xml/DemoIRP.OData4 --workspace build/edt_WS/DemoIRP.OData4 --edt-cli "C:/Users/1dema/AppData/Local/1C/1cedtstart/installations/1C_EDT (Lite) 2026.2/1cedt/1cedtcli.exe"
+
+XML to CF/CFE:
+oscript .ci/scripts/build/compile-cf.os `
+  --xml "build/xml/DemoIRP" `
+  --out "build/cf/DemoIRP.cf" `
+  --ibconnection "/FD:\Работа\Для курсов\Базы 1С\DemoIRP" `
+  --db-user "Admin"
+
+oscript .ci/scripts/build/compile-cfe.os `
+  --xml "build/xml/DemoIRP.OData4" `
+  --out "build/cfe/OData4.cfe" `
+  --ibconnection "/FD:\Работа\Для курсов\Базы 1С\DemoIRP" `
+  --db-user "Admin"
+  
+ Проверка применимости расширения:
+ oscript .ci/scripts/checks/syntax-check.os `
+  --ibconnection "/FD:\Работа\Для курсов\Базы 1С\DemoIRP" `
+  --db-user "Admin" `
+  --extension "OData4"
+  
+ Блокировка сеансов:
+  oscript .ci/scripts/deploy/cluster/sessions-lock.os `
+

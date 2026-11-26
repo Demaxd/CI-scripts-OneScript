@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="428fe477-03d1-424f-bfd0-9941ca56b207">
+  <name>OData4</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ConfigurationExtension">
+    <defaultRunMode>Checked</defaultRunMode>
+    <managedApplicationModule>Extended</managedApplicationModule>
+  </extension>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="a658b222-13df-494b-9a9e-4ac91d699aaf"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="0db58b84-e6d2-4af3-98a4-6479dfd019f0"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="541776e7-ebb3-4bfa-b3fa-ac4fdb5a55af"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="8e38f2c7-6c98-49d2-ad3c-2de880b98f48"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="a5198a76-0829-491d-88e6-a52665dccf9e"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="21e66942-39c4-4364-9101-db6f9bb602d4"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="ef3023ff-5e32-4ca3-a596-d890785110ff"/>
+  <namePrefix>OData4_</namePrefix>
+  <configurationExtensionCompatibilityMode>8.3.11</configurationExtensionCompatibilityMode>
+  <configurationExtensionPurpose>AddOn</configurationExtensionPurpose>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <scriptVariant>Russian</scriptVariant>
+  <vendor>ООО «ВиикоСервис»</vendor>
+  <version>1.0.1</version>
+  <languages uuid="4b8b0948-ef96-459d-b7eb-8f260e2e7c55">
+    <name>Russian</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:LanguageExtension">
+      <synonym>Extended</synonym>
+      <languageCode>Checked</languageCode>
+    </extension>
+    <languageCode>ru</languageCode>
+  </languages>
+  <subsystems>Subsystem.OData4</subsystems>
+  <roles>Role.OData4_Администратор</roles>
+  <roles>Role.OData4_СлужебныйПользователь</roles>
+  <roles>Role.OData4_Пользователь</roles>
+  <commonTemplates>CommonTemplate.OData4_Компонента</commonTemplates>
+  <commonModules>CommonModule.OData4_Сервис</commonModules>
+  <commonModules>CommonModule.OData4_Маршрутизатор</commonModules>
+  <commonModules>CommonModule.OData4_Модель</commonModules>
+  <commonModules>CommonModule.OData4_МодельПовтИсп</commonModules>
+  <commonModules>CommonModule.OData4_Сериализация</commonModules>
+  <commonModules>CommonModule.OData4_Чтение</commonModules>
+  <commonModules>CommonModule.OData4_ВыдачаNative</commonModules>
+  <commonModules>CommonModule.OData4_Метаданные</commonModules>
+  <commonModules>CommonModule.OData4_ПовтИспВызова</commonModules>
+  <commonModules>CommonModule.OData4_Разбор</commonModules>
+  <commonModules>CommonModule.OData4_Генератор</commonModules>
+  <commonModules>CommonModule.OData4_Планировщик</commonModules>
+  <commonModules>CommonModule.OData4_Движок</commonModules>
+  <commonModules>CommonModule.OData4_ДвижокПовтИсп</commonModules>
+  <commonModules>CommonModule.OData4_РегистрыМодель</commonModules>
+  <commonModules>CommonModule.OData4_ВиртуальныеТаблицы</commonModules>
+  <commonModules>CommonModule.OData4_ПланApply</commonModules>
+  <commonModules>CommonModule.OData4_НастройкиСервиса</commonModules>
+  <commonModules>CommonModule.OData4_Журнал</commonModules>
+  <commonModules>CommonModule.OData4_ЖурналПовтИсп</commonModules>
+  <commonModules>CommonModule.OData4_Очистка</commonModules>
+  <commonModules>CommonModule.OData4_НастройкиВызовСервера</commonModules>
+  <commonModules>CommonModule.OData4_Безопасность</commonModules>
+  <commonModules>CommonModule.OData4_БезопасностьВызов</commonModules>
+  <commonModules>CommonModule.OData4_Профили</commonModules>
+  <commonModules>CommonModule.OData4_ПрофилиКэш</commonModules>
+  <commonModules>CommonModule.OData4_ПрофильМодели</commonModules>
+  <commonModules>CommonModule.OData4_ПрофильМоделиКэш</commonModules>
+  <commonModules>CommonModule.OData4_Хранилище</commonModules>
+  <commonModules>CommonModule.OData4_КэшМетаданных</commonModules>
+  <commonModules>CommonModule.OData4_КэшМетаданныхЗапись</commonModules>
+  <commonModules>CommonModule.OData4_МодельКэш</commonModules>
+  <commonModules>CommonModule.OData4_Состав</commonModules>
+  <commonModules>CommonModule.OData4_ОбъектыМодель</commonModules>
+  <commonModules>CommonModule.OData4_ПроверкаУдаления</commonModules>
+  <commonModules>CommonModule.OData4_Запись</commonModules>
+  <commonModules>CommonModule.OData4_ЗаписьВызов</commonModules>
+  <commonModules>CommonModule.OData4_ЗаписьПоля</commonModules>
+  <commonModules>CommonModule.OData4_Действия</commonModules>
+  <commonModules>CommonModule.OData4_Пакет</commonModules>
+  <commonModules>CommonModule.OData4_ПакетВыполнение</commonModules>
+  <commonModules>CommonModule.OData4_РазборТелNative</commonModules>
+  <commonModules>CommonModule.OData4_ПовторыЗапросов</commonModules>
+  <httpServices>HTTPService.OData4</httpServices>
+  <httpServices>HTTPService.OData4T</httpServices>
+  <catalogs>Catalog.OData4_Профили</catalogs>
+  <catalogs>Catalog.OData4_Токены</catalogs>
+  <dataProcessors>DataProcessor.OData4_Настройки</dataProcessors>
+  <informationRegisters>InformationRegister.OData4_Настройки</informationRegisters>
+  <informationRegisters>InformationRegister.OData4_Журнал</informationRegisters>
+  <informationRegisters>InformationRegister.OData4_ПрофилиПользователей</informationRegisters>
+  <informationRegisters>InformationRegister.OData4_СчётчикиЗапросов</informationRegisters>
+  <informationRegisters>InformationRegister.OData4_ТокеныПродолжения</informationRegisters>
+  <informationRegisters>InformationRegister.OData4_КэшМетаданных</informationRegisters>
+  <informationRegisters>InformationRegister.OData4_СоставСтандартногоИнтерфейса</informationRegisters>
+  <informationRegisters>InformationRegister.OData4_Состав</informationRegisters>
+  <informationRegisters>InformationRegister.OData4_ПовторыЗапросов</informationRegisters>
+</mdclass:Configuration>

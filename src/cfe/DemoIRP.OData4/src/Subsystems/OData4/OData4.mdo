@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="05997c53-71b5-4ce4-9a87-8debceb37ff1">
+  <name>OData4</name>
+  <synonym>
+    <key>ru</key>
+    <value>OData4</value>
+  </synonym>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>DataProcessor.OData4_Настройки</content>
+</mdclass:Subsystem>

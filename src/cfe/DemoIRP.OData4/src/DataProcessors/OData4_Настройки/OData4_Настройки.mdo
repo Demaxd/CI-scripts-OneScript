@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="79bbf7e3-2c98-4071-b0ca-b05e4b27d734">
+  <producedTypes>
+    <objectType typeId="55e8438b-280e-474f-97c3-f43a4127996f" valueTypeId="952ed109-ef11-4c46-b97d-94eb091bf18b"/>
+    <managerType typeId="097e672a-10bd-4afd-86e5-20fba6a9670f" valueTypeId="6d6c5de3-858a-492b-b928-b51f3251eb4e"/>
+  </producedTypes>
+  <name>OData4_Настройки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки OData4</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.OData4_Настройки.Form.Форма</defaultForm>
+  <forms uuid="101ff2f5-c818-4678-8f6a-43fee348c6da">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки OData4</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+  </forms>
+  <forms uuid="77baaf68-1ead-4f32-a0c9-dd3c45732995">
+    <name>Предупреждение</name>
+    <synonym>
+      <key>ru</key>
+      <value>OData4: опасные настройки</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+  </forms>
+  <forms uuid="1d9a4c77-2f83-41b6-9f5e-7c0a5b3e8d12">
+    <name>Профиль</name>
+    <synonym>
+      <key>ru</key>
+      <value>OData4: профиль</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+  </forms>
+  <forms uuid="6b1c8e34-95af-4d27-a0b8-53d7e2f14c96">
+    <name>ВыпускТокена</name>
+    <synonym>
+      <key>ru</key>
+      <value>OData4: выпуск токена</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

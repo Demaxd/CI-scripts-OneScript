@@ -1,0 +1,5472 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form:Form xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:form="http://g5.1c.ru/v8/dt/form">
+  <title>
+    <key>de</key>
+    <value>POS</value>
+  </title>
+  <title>
+    <key>tr</key>
+    <value>POS</value>
+  </title>
+  <title>
+    <key>en</key>
+    <value>POS</value>
+  </title>
+  <title>
+    <key>fr</key>
+    <value>PDV</value>
+  </title>
+  <title>
+    <key>ru</key>
+    <value>РМК</value>
+  </title>
+  <items xsi:type="form:FormGroup">
+    <name>GroupMain</name>
+    <id>593</id>
+    <items xsi:type="form:FormGroup">
+      <name>GroupLeft</name>
+      <id>599</id>
+      <items xsi:type="form:FormGroup">
+        <name>Group1</name>
+        <id>634</id>
+        <items xsi:type="form:FormGroup">
+          <name>Group3</name>
+          <id>659</id>
+          <items xsi:type="form:FormGroup">
+            <name>GroupDetailedInformation</name>
+            <id>865</id>
+            <items xsi:type="form:FormField">
+              <name>DetailedInformation</name>
+              <id>873</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <dataPath xsi:type="form:DataPath">
+                <segments>HTMLTextTemplate</segments>
+              </dataPath>
+              <titleLocation>None</titleLocation>
+              <extendedTooltip>
+                <name>DetailedInformationExtendedTooltip</name>
+                <id>875</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <contextMenu>
+                <name>DetailedInformationContextMenu</name>
+                <id>874</id>
+                <autoFill>true</autoFill>
+              </contextMenu>
+              <type>HTMLDocumentField</type>
+              <readOnly>true</readOnly>
+              <editMode>Enter</editMode>
+              <showInHeader>true</showInHeader>
+              <headerHorizontalAlign>Left</headerHorizontalAlign>
+              <showInFooter>true</showInFooter>
+              <extInfo xsi:type="form:HtmlFieldExtInfo">
+                <width>50</width>
+                <autoMaxWidth>true</autoMaxWidth>
+                <height>2</height>
+                <autoMaxHeight>true</autoMaxHeight>
+                <horizontalStretch>true</horizontalStretch>
+                <verticalStretch>true</verticalStretch>
+                <borderColor xsi:type="core:ColorDef">
+                  <red>255</red>
+                  <green>255</green>
+                  <blue>255</blue>
+                </borderColor>
+              </extInfo>
+            </items>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <horizontalStretch>true</horizontalStretch>
+            <extendedTooltip>
+              <name>GroupDetailedInformationExtendedTooltip</name>
+              <id>866</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualGroup</type>
+            <extInfo xsi:type="form:UsualGroupExtInfo">
+              <group>AlwaysHorizontal</group>
+              <behavior>Auto</behavior>
+              <showLeftMargin>true</showLeftMargin>
+              <united>true</united>
+              <throughAlign>Auto</throughAlign>
+              <currentRowUse>Auto</currentRowUse>
+            </extInfo>
+          </items>
+          <items xsi:type="form:FormGroup">
+            <name>GroupItemListButtons</name>
+            <id>838</id>
+            <items xsi:type="form:FormField">
+              <name>RetailCustomer</name>
+              <id>923</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <dataPath xsi:type="form:DataPath">
+                <segments>Object.RetailCustomer</segments>
+              </dataPath>
+              <titleLocation>None</titleLocation>
+              <extendedTooltip>
+                <name>RetailCustomerExtendedTooltip</name>
+                <id>925</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <contextMenu>
+                <name>RetailCustomerContextMenu</name>
+                <id>924</id>
+                <autoFill>true</autoFill>
+              </contextMenu>
+              <type>LabelField</type>
+              <horizontalAlign>Right</horizontalAlign>
+              <editMode>Enter</editMode>
+              <showInHeader>true</showInHeader>
+              <headerHorizontalAlign>Left</headerHorizontalAlign>
+              <showInFooter>true</showInFooter>
+              <extInfo xsi:type="form:LabelFieldExtInfo">
+                <autoMaxHeight>true</autoMaxHeight>
+                <horizontalStretch>true</horizontalStretch>
+                <textColor xsi:type="core:ColorRef">
+                  <color>Style.FieldSelectionBackColor</color>
+                </textColor>
+                <font xsi:type="core:FontDef">
+                  <height>20.0</height>
+                </font>
+              </extInfo>
+            </items>
+            <items xsi:type="form:Button">
+              <name>ClearRetailCustomer</name>
+              <id>962</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>ClearRetailCustomerExtendedTooltip</name>
+                <id>963</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <type>UsualButton</type>
+              <commandName>Form.Command.ClearRetailCustomer</commandName>
+              <buttonImportance>Supplementary</buttonImportance>
+              <representation>Auto</representation>
+              <width>2</width>
+              <autoMaxWidth>true</autoMaxWidth>
+              <height>1</height>
+              <autoMaxHeight>true</autoMaxHeight>
+              <groupVerticalAlign>Center</groupVerticalAlign>
+              <placementArea>UserCmds</placementArea>
+              <representationInContextMenu>Auto</representationInContextMenu>
+              <shapeRepresentation>None</shapeRepresentation>
+            </items>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <extendedTooltip>
+              <name>GroupItemListButtonsExtendedTooltip</name>
+              <id>839</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualGroup</type>
+            <extInfo xsi:type="form:UsualGroupExtInfo">
+              <group>AlwaysHorizontal</group>
+              <behavior>Auto</behavior>
+              <showLeftMargin>true</showLeftMargin>
+              <united>true</united>
+              <throughAlign>Auto</throughAlign>
+              <currentRowUse>Auto</currentRowUse>
+            </extInfo>
+          </items>
+          <items xsi:type="form:FormGroup">
+            <name>Group2</name>
+            <id>657</id>
+            <items xsi:type="form:FormGroup">
+              <name>GroupTablePage</name>
+              <id>973</id>
+              <items xsi:type="form:FormGroup">
+                <name>ItemListPage</name>
+                <id>975</id>
+                <items xsi:type="form:Table">
+                  <name>ItemList</name>
+                  <id>606</id>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <dataPath xsi:type="form:DataPath">
+                    <segments>Object.ItemList</segments>
+                  </dataPath>
+                  <titleLocation>None</titleLocation>
+                  <items xsi:type="form:FormGroup">
+                    <name>ItemListGroupItem</name>
+                    <id>857</id>
+                    <items xsi:type="form:FormField">
+                      <name>ItemListItem</name>
+                      <id>821</id>
+                      <visible>true</visible>
+                      <enabled>true</enabled>
+                      <userVisible>
+                        <common>true</common>
+                      </userVisible>
+                      <dataPath xsi:type="form:DataPath">
+                        <segments>Object.ItemList.Item</segments>
+                      </dataPath>
+                      <handlers>
+                        <event>OnChange</event>
+                        <name>ItemListItemOnChange</name>
+                      </handlers>
+                      <extendedTooltip>
+                        <name>ItemListItemExtendedTooltip</name>
+                        <id>823</id>
+                        <type>Label</type>
+                        <autoMaxWidth>true</autoMaxWidth>
+                        <autoMaxHeight>true</autoMaxHeight>
+                        <extInfo xsi:type="form:LabelDecorationExtInfo">
+                          <horizontalAlign>Left</horizontalAlign>
+                        </extInfo>
+                      </extendedTooltip>
+                      <contextMenu>
+                        <name>ItemListItemContextMenu</name>
+                        <id>822</id>
+                        <autoFill>true</autoFill>
+                      </contextMenu>
+                      <type>InputField</type>
+                      <readOnly>true</readOnly>
+                      <editMode>Enter</editMode>
+                      <headerHorizontalAlign>Left</headerHorizontalAlign>
+                      <showInFooter>true</showInFooter>
+                      <extInfo xsi:type="form:InputFieldExtInfo">
+                        <handlers>
+                          <event>EditTextChange</event>
+                          <name>ItemListItemEditTextChange</name>
+                        </handlers>
+                        <handlers>
+                          <event>StartChoice</event>
+                          <name>ItemListItemStartChoice</name>
+                        </handlers>
+                        <maxWidth>14</maxWidth>
+                        <autoMaxHeight>true</autoMaxHeight>
+                        <wrap>true</wrap>
+                        <multiLine>true</multiLine>
+                        <chooseType>true</chooseType>
+                        <typeDomainEnabled>true</typeDomainEnabled>
+                        <textEdit>true</textEdit>
+                        <textSize>Normal</textSize>
+                        <font xsi:type="core:FontDef">
+                          <height>14.0</height>
+                        </font>
+                      </extInfo>
+                    </items>
+                    <items xsi:type="form:FormField">
+                      <name>ItemListItemKey</name>
+                      <id>782</id>
+                      <visible>true</visible>
+                      <enabled>true</enabled>
+                      <userVisible>
+                        <common>true</common>
+                      </userVisible>
+                      <dataPath xsi:type="form:DataPath">
+                        <segments>Object.ItemList.ItemKey</segments>
+                      </dataPath>
+                      <handlers>
+                        <event>OnChange</event>
+                        <name>ItemListItemKeyOnChange</name>
+                      </handlers>
+                      <extendedTooltip>
+                        <name>ItemListItemKeyExtendedTooltip</name>
+                        <id>784</id>
+                        <type>Label</type>
+                        <autoMaxWidth>true</autoMaxWidth>
+                        <autoMaxHeight>true</autoMaxHeight>
+                        <extInfo xsi:type="form:LabelDecorationExtInfo">
+                          <horizontalAlign>Left</horizontalAlign>
+                        </extInfo>
+                      </extendedTooltip>
+                      <contextMenu>
+                        <name>ItemListItemKeyContextMenu</name>
+                        <id>783</id>
+                        <autoFill>true</autoFill>
+                      </contextMenu>
+                      <type>InputField</type>
+                      <readOnly>true</readOnly>
+                      <editMode>Enter</editMode>
+                      <headerHorizontalAlign>Left</headerHorizontalAlign>
+                      <showInFooter>true</showInFooter>
+                      <extInfo xsi:type="form:InputFieldExtInfo">
+                        <maxWidth>10</maxWidth>
+                        <autoMaxHeight>true</autoMaxHeight>
+                        <wrap>true</wrap>
+                        <chooseType>true</chooseType>
+                        <typeDomainEnabled>true</typeDomainEnabled>
+                        <textEdit>true</textEdit>
+                        <choiceParameterLinks>
+                          <name>Filter.Item</name>
+                          <datapath xsi:type="form:DataPath">
+                            <segments>Items.ItemList.CurrentData.Item</segments>
+                          </datapath>
+                        </choiceParameterLinks>
+                        <textSize>Normal</textSize>
+                        <font xsi:type="core:FontDef">
+                          <height>14.0</height>
+                        </font>
+                      </extInfo>
+                    </items>
+                    <visible>true</visible>
+                    <enabled>true</enabled>
+                    <userVisible>
+                      <common>true</common>
+                    </userVisible>
+                    <title>
+                      <key>de</key>
+                      <value>Produkt</value>
+                    </title>
+                    <title>
+                      <key>tr</key>
+                      <value>Malzeme</value>
+                    </title>
+                    <title>
+                      <key>en</key>
+                      <value>Item</value>
+                    </title>
+                    <title>
+                      <key>fr</key>
+                      <value>Article</value>
+                    </title>
+                    <title>
+                      <key>ru</key>
+                      <value>Номенклатура</value>
+                    </title>
+                    <extendedTooltip>
+                      <name>ItemListGroupItemExtendedTooltip</name>
+                      <id>858</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <type>ColumnGroup</type>
+                    <extInfo xsi:type="form:ColumnGroupExtInfo">
+                      <group>Vertical</group>
+                      <showTitle>auto</showTitle>
+                      <showInHeader>true</showInHeader>
+                      <headerPicture xsi:type="core:PictureRef">
+                        <picture>CommonPicture.Purchase</picture>
+                      </headerPicture>
+                      <showInCard>true</showInCard>
+                    </extInfo>
+                  </items>
+                  <items xsi:type="form:FormField">
+                    <name>ItemListSerialLotNumbersPresentation</name>
+                    <id>970</id>
+                    <title>
+                      <key>en</key>
+                      <value>Serial number</value>
+                    </title>
+                    <title>
+                      <key>tr</key>
+                      <value>Seri numarası</value>
+                    </title>
+                    <title>
+                      <key>ru</key>
+                      <value>Серийный номер</value>
+                    </title>
+                    <visible>true</visible>
+                    <enabled>true</enabled>
+                    <userVisible>
+                      <common>true</common>
+                    </userVisible>
+                    <dataPath xsi:type="form:DataPath">
+                      <segments>Object.ItemList.SerialLotNumbersPresentation</segments>
+                    </dataPath>
+                    <extendedTooltip>
+                      <name>ItemListSerialLotNumbersPresentationExtendedTooltip</name>
+                      <id>972</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>ItemListSerialLotNumbersPresentationContextMenu</name>
+                      <id>971</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <type>InputField</type>
+                    <horizontalAlign>Center</horizontalAlign>
+                    <editMode>Enter</editMode>
+                    <showInHeader>true</showInHeader>
+                    <headerPicture xsi:type="core:PictureRef">
+                      <picture>CommonPicture.SerialNumber</picture>
+                    </headerPicture>
+                    <headerHorizontalAlign>Left</headerHorizontalAlign>
+                    <showInFooter>true</showInFooter>
+                    <extInfo xsi:type="form:InputFieldExtInfo">
+                      <handlers>
+                        <event>StartChoice</event>
+                        <name>ItemListSerialLotNumbersPresentationStartChoice</name>
+                      </handlers>
+                      <handlers>
+                        <event>Clearing</event>
+                        <name>ItemListSerialLotNumbersPresentationClearing</name>
+                      </handlers>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <wrap>true</wrap>
+                      <clearButton>true</clearButton>
+                      <chooseType>true</chooseType>
+                      <typeDomainEnabled>true</typeDomainEnabled>
+                      <textSize>Normal</textSize>
+                      <font xsi:type="core:FontDef">
+                        <height>14.0</height>
+                        <bold>true</bold>
+                      </font>
+                    </extInfo>
+                  </items>
+                  <items xsi:type="form:FormField">
+                    <name>ItemListQuantity</name>
+                    <id>794</id>
+                    <title>
+                      <key>de</key>
+                      <value>Erwartete Anzahl</value>
+                    </title>
+                    <title>
+                      <key>tr</key>
+                      <value>Miktar</value>
+                    </title>
+                    <title>
+                      <key>en</key>
+                      <value>Quantity</value>
+                    </title>
+                    <title>
+                      <key>fr</key>
+                      <value>Quantité</value>
+                    </title>
+                    <title>
+                      <key>ru</key>
+                      <value>Количество</value>
+                    </title>
+                    <visible>true</visible>
+                    <enabled>true</enabled>
+                    <userVisible>
+                      <common>true</common>
+                    </userVisible>
+                    <dataPath xsi:type="form:DataPath">
+                      <segments>Object.ItemList.Quantity</segments>
+                    </dataPath>
+                    <handlers>
+                      <event>OnChange</event>
+                      <name>ItemListQuantityOnChange</name>
+                    </handlers>
+                    <extendedTooltip>
+                      <name>ItemListQuantityExtendedTooltip</name>
+                      <id>796</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>ItemListQuantityContextMenu</name>
+                      <id>795</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <type>InputField</type>
+                    <editMode>Enter</editMode>
+                    <showInHeader>true</showInHeader>
+                    <headerPicture xsi:type="core:PictureRef">
+                      <picture>CommonPicture.Quantity</picture>
+                    </headerPicture>
+                    <headerHorizontalAlign>Left</headerHorizontalAlign>
+                    <showInFooter>true</showInFooter>
+                    <extInfo xsi:type="form:InputFieldExtInfo">
+                      <maxWidth>6</maxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <wrap>true</wrap>
+                      <chooseType>true</chooseType>
+                      <typeDomainEnabled>true</typeDomainEnabled>
+                      <textEdit>true</textEdit>
+                      <textSize>Normal</textSize>
+                      <font xsi:type="core:FontDef">
+                        <height>18.0</height>
+                      </font>
+                    </extInfo>
+                  </items>
+                  <items xsi:type="form:FormField">
+                    <name>ItemListUnit</name>
+                    <id>803</id>
+                    <enabled>true</enabled>
+                    <userVisible>
+                      <common>true</common>
+                    </userVisible>
+                    <dataPath xsi:type="form:DataPath">
+                      <segments>Object.ItemList.Unit</segments>
+                    </dataPath>
+                    <handlers>
+                      <event>OnChange</event>
+                      <name>ItemListUnitOnChange</name>
+                    </handlers>
+                    <extendedTooltip>
+                      <name>ItemListUnitExtendedTooltip</name>
+                      <id>805</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>ItemListUnitContextMenu</name>
+                      <id>804</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <type>InputField</type>
+                    <editMode>Enter</editMode>
+                    <showInHeader>true</showInHeader>
+                    <headerHorizontalAlign>Left</headerHorizontalAlign>
+                    <showInFooter>true</showInFooter>
+                    <extInfo xsi:type="form:InputFieldExtInfo">
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <wrap>true</wrap>
+                      <chooseType>true</chooseType>
+                      <typeDomainEnabled>true</typeDomainEnabled>
+                      <textEdit>true</textEdit>
+                      <textSize>Normal</textSize>
+                    </extInfo>
+                  </items>
+                  <items xsi:type="form:FormField">
+                    <name>ItemListPrice</name>
+                    <id>791</id>
+                    <visible>true</visible>
+                    <enabled>true</enabled>
+                    <userVisible>
+                      <common>true</common>
+                    </userVisible>
+                    <dataPath xsi:type="form:DataPath">
+                      <segments>Object.ItemList.Price</segments>
+                    </dataPath>
+                    <handlers>
+                      <event>OnChange</event>
+                      <name>ItemListPriceOnChange</name>
+                    </handlers>
+                    <extendedTooltip>
+                      <name>ItemListPriceExtendedTooltip</name>
+                      <id>793</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>ItemListPriceContextMenu</name>
+                      <id>792</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <type>InputField</type>
+                    <editMode>Enter</editMode>
+                    <showInHeader>true</showInHeader>
+                    <headerPicture xsi:type="core:PictureRef">
+                      <picture>CommonPicture.Price</picture>
+                    </headerPicture>
+                    <headerHorizontalAlign>Left</headerHorizontalAlign>
+                    <showInFooter>true</showInFooter>
+                    <extInfo xsi:type="form:InputFieldExtInfo">
+                      <maxWidth>7</maxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <wrap>true</wrap>
+                      <chooseType>true</chooseType>
+                      <typeDomainEnabled>true</typeDomainEnabled>
+                      <textEdit>true</textEdit>
+                      <textSize>Normal</textSize>
+                      <font xsi:type="core:FontDef">
+                        <height>18.0</height>
+                      </font>
+                    </extInfo>
+                  </items>
+                  <items xsi:type="form:FormField">
+                    <name>ItemListOffersAmount</name>
+                    <id>788</id>
+                    <visible>true</visible>
+                    <enabled>true</enabled>
+                    <userVisible>
+                      <common>true</common>
+                    </userVisible>
+                    <dataPath xsi:type="form:DataPath">
+                      <segments>Object.ItemList.OffersAmount</segments>
+                    </dataPath>
+                    <extendedTooltip>
+                      <name>ItemListOffersAmountExtendedTooltip</name>
+                      <id>790</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>ItemListOffersAmountContextMenu</name>
+                      <id>789</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <type>InputField</type>
+                    <readOnly>true</readOnly>
+                    <editMode>Enter</editMode>
+                    <showInHeader>true</showInHeader>
+                    <headerPicture xsi:type="core:PictureRef">
+                      <picture>CommonPicture.SpecialOffer</picture>
+                    </headerPicture>
+                    <headerHorizontalAlign>Left</headerHorizontalAlign>
+                    <showInFooter>true</showInFooter>
+                    <extInfo xsi:type="form:InputFieldExtInfo">
+                      <maxWidth>7</maxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <wrap>true</wrap>
+                      <chooseType>true</chooseType>
+                      <typeDomainEnabled>true</typeDomainEnabled>
+                      <textEdit>true</textEdit>
+                      <textSize>Normal</textSize>
+                      <font xsi:type="core:FontDef">
+                        <height>18.0</height>
+                      </font>
+                    </extInfo>
+                  </items>
+                  <items xsi:type="form:FormField">
+                    <name>ItemListTaxAmount</name>
+                    <id>797</id>
+                    <enabled>true</enabled>
+                    <userVisible>
+                      <common>true</common>
+                    </userVisible>
+                    <dataPath xsi:type="form:DataPath">
+                      <segments>Object.ItemList.TaxAmount</segments>
+                    </dataPath>
+                    <extendedTooltip>
+                      <name>ItemListTaxAmountExtendedTooltip</name>
+                      <id>799</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>ItemListTaxAmountContextMenu</name>
+                      <id>798</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <type>InputField</type>
+                    <editMode>Enter</editMode>
+                    <showInHeader>true</showInHeader>
+                    <headerHorizontalAlign>Left</headerHorizontalAlign>
+                    <showInFooter>true</showInFooter>
+                    <extInfo xsi:type="form:InputFieldExtInfo">
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <wrap>true</wrap>
+                      <chooseType>true</chooseType>
+                      <typeDomainEnabled>true</typeDomainEnabled>
+                      <textEdit>true</textEdit>
+                      <textSize>Normal</textSize>
+                      <font xsi:type="core:FontDef">
+                        <height>18.0</height>
+                      </font>
+                    </extInfo>
+                  </items>
+                  <items xsi:type="form:FormField">
+                    <name>ItemListTotalAmount</name>
+                    <id>776</id>
+                    <visible>true</visible>
+                    <enabled>true</enabled>
+                    <userVisible>
+                      <common>true</common>
+                    </userVisible>
+                    <dataPath xsi:type="form:DataPath">
+                      <segments>Object.ItemList.TotalAmount</segments>
+                    </dataPath>
+                    <handlers>
+                      <event>OnChange</event>
+                      <name>ItemListTotalAmountOnChange</name>
+                    </handlers>
+                    <extendedTooltip>
+                      <name>ItemListTotalAmountExtendedTooltip</name>
+                      <id>778</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>ItemListTotalAmountContextMenu</name>
+                      <id>777</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <type>InputField</type>
+                    <readOnly>true</readOnly>
+                    <editMode>Enter</editMode>
+                    <showInHeader>true</showInHeader>
+                    <headerPicture xsi:type="core:PictureRef">
+                      <picture>CommonPicture.Total</picture>
+                    </headerPicture>
+                    <headerHorizontalAlign>Left</headerHorizontalAlign>
+                    <showInFooter>true</showInFooter>
+                    <extInfo xsi:type="form:InputFieldExtInfo">
+                      <maxWidth>7</maxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <wrap>true</wrap>
+                      <chooseType>true</chooseType>
+                      <typeDomainEnabled>true</typeDomainEnabled>
+                      <textEdit>true</textEdit>
+                      <textSize>Normal</textSize>
+                      <font xsi:type="core:FontDef">
+                        <height>18.0</height>
+                      </font>
+                    </extInfo>
+                  </items>
+                  <items xsi:type="form:FormField">
+                    <name>ItemListKey</name>
+                    <id>800</id>
+                    <enabled>true</enabled>
+                    <userVisible>
+                      <common>true</common>
+                    </userVisible>
+                    <dataPath xsi:type="form:DataPath">
+                      <segments>Object.ItemList.Key</segments>
+                    </dataPath>
+                    <extendedTooltip>
+                      <name>ItemListKeyExtendedTooltip</name>
+                      <id>802</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>ItemListKeyContextMenu</name>
+                      <id>801</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <type>LabelField</type>
+                    <editMode>Enter</editMode>
+                    <showInHeader>true</showInHeader>
+                    <headerHorizontalAlign>Left</headerHorizontalAlign>
+                    <showInFooter>true</showInFooter>
+                    <extInfo xsi:type="form:LabelFieldExtInfo">
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                    </extInfo>
+                  </items>
+                  <items xsi:type="form:FormField">
+                    <name>ItemListPriceType</name>
+                    <id>806</id>
+                    <enabled>true</enabled>
+                    <userVisible>
+                      <common>true</common>
+                    </userVisible>
+                    <dataPath xsi:type="form:DataPath">
+                      <segments>Object.ItemList.PriceType</segments>
+                    </dataPath>
+                    <handlers>
+                      <event>OnChange</event>
+                      <name>ItemListPriceTypeOnChange</name>
+                    </handlers>
+                    <extendedTooltip>
+                      <name>ItemListPriceTypeExtendedTooltip</name>
+                      <id>808</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>ItemListPriceTypeContextMenu</name>
+                      <id>807</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <type>InputField</type>
+                    <editMode>Enter</editMode>
+                    <showInHeader>true</showInHeader>
+                    <headerHorizontalAlign>Left</headerHorizontalAlign>
+                    <showInFooter>true</showInFooter>
+                    <extInfo xsi:type="form:InputFieldExtInfo">
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <wrap>true</wrap>
+                      <chooseType>true</chooseType>
+                      <typeDomainEnabled>true</typeDomainEnabled>
+                      <textEdit>true</textEdit>
+                      <textSize>Normal</textSize>
+                    </extInfo>
+                  </items>
+                  <items xsi:type="form:FormField">
+                    <name>ItemListStore</name>
+                    <id>785</id>
+                    <enabled>true</enabled>
+                    <userVisible>
+                      <common>true</common>
+                    </userVisible>
+                    <dataPath xsi:type="form:DataPath">
+                      <segments>Object.ItemList.Store</segments>
+                    </dataPath>
+                    <extendedTooltip>
+                      <name>ItemListStoreExtendedTooltip</name>
+                      <id>787</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>ItemListStoreContextMenu</name>
+                      <id>786</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <type>InputField</type>
+                    <editMode>Enter</editMode>
+                    <showInHeader>true</showInHeader>
+                    <headerHorizontalAlign>Left</headerHorizontalAlign>
+                    <showInFooter>true</showInFooter>
+                    <extInfo xsi:type="form:InputFieldExtInfo">
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <wrap>true</wrap>
+                      <chooseType>true</chooseType>
+                      <typeDomainEnabled>true</typeDomainEnabled>
+                      <textEdit>true</textEdit>
+                      <textSize>Normal</textSize>
+                    </extInfo>
+                  </items>
+                  <items xsi:type="form:FormField">
+                    <name>ItemListDetail</name>
+                    <id>809</id>
+                    <enabled>true</enabled>
+                    <userVisible>
+                      <common>true</common>
+                    </userVisible>
+                    <dataPath xsi:type="form:DataPath">
+                      <segments>Object.ItemList.Detail</segments>
+                    </dataPath>
+                    <extendedTooltip>
+                      <name>ItemListDetailExtendedTooltip</name>
+                      <id>811</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>ItemListDetailContextMenu</name>
+                      <id>810</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <type>InputField</type>
+                    <editMode>Enter</editMode>
+                    <showInHeader>true</showInHeader>
+                    <headerHorizontalAlign>Left</headerHorizontalAlign>
+                    <showInFooter>true</showInFooter>
+                    <extInfo xsi:type="form:InputFieldExtInfo">
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <wrap>true</wrap>
+                      <chooseType>true</chooseType>
+                      <typeDomainEnabled>true</typeDomainEnabled>
+                      <textEdit>true</textEdit>
+                      <textSize>Normal</textSize>
+                    </extInfo>
+                  </items>
+                  <items xsi:type="form:FormField">
+                    <name>ItemListProfitLossCenter</name>
+                    <id>812</id>
+                    <enabled>true</enabled>
+                    <userVisible>
+                      <common>true</common>
+                    </userVisible>
+                    <dataPath xsi:type="form:DataPath">
+                      <segments>Object.ItemList.ProfitLossCenter</segments>
+                    </dataPath>
+                    <extendedTooltip>
+                      <name>ItemListProfitLossCenterExtendedTooltip</name>
+                      <id>814</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>ItemListProfitLossCenterContextMenu</name>
+                      <id>813</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <type>InputField</type>
+                    <editMode>Enter</editMode>
+                    <showInHeader>true</showInHeader>
+                    <headerHorizontalAlign>Left</headerHorizontalAlign>
+                    <showInFooter>true</showInFooter>
+                    <extInfo xsi:type="form:InputFieldExtInfo">
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <wrap>true</wrap>
+                      <chooseType>true</chooseType>
+                      <typeDomainEnabled>true</typeDomainEnabled>
+                      <textEdit>true</textEdit>
+                      <textSize>Normal</textSize>
+                    </extInfo>
+                  </items>
+                  <items xsi:type="form:FormField">
+                    <name>ItemListRevenueType</name>
+                    <id>815</id>
+                    <enabled>true</enabled>
+                    <userVisible>
+                      <common>true</common>
+                    </userVisible>
+                    <dataPath xsi:type="form:DataPath">
+                      <segments>Object.ItemList.RevenueType</segments>
+                    </dataPath>
+                    <extendedTooltip>
+                      <name>ItemListRevenueTypeExtendedTooltip</name>
+                      <id>817</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>ItemListRevenueTypeContextMenu</name>
+                      <id>816</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <type>InputField</type>
+                    <editMode>Enter</editMode>
+                    <showInHeader>true</showInHeader>
+                    <headerHorizontalAlign>Left</headerHorizontalAlign>
+                    <showInFooter>true</showInFooter>
+                    <extInfo xsi:type="form:InputFieldExtInfo">
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <wrap>true</wrap>
+                      <chooseType>true</chooseType>
+                      <typeDomainEnabled>true</typeDomainEnabled>
+                      <textEdit>true</textEdit>
+                      <textSize>Normal</textSize>
+                    </extInfo>
+                  </items>
+                  <items xsi:type="form:FormField">
+                    <name>ItemListAdditionalAnalytic</name>
+                    <id>818</id>
+                    <enabled>true</enabled>
+                    <userVisible>
+                      <common>true</common>
+                    </userVisible>
+                    <dataPath xsi:type="form:DataPath">
+                      <segments>Object.ItemList.AdditionalAnalytic</segments>
+                    </dataPath>
+                    <extendedTooltip>
+                      <name>ItemListAdditionalAnalyticExtendedTooltip</name>
+                      <id>820</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>ItemListAdditionalAnalyticContextMenu</name>
+                      <id>819</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <type>InputField</type>
+                    <editMode>Enter</editMode>
+                    <showInHeader>true</showInHeader>
+                    <headerHorizontalAlign>Left</headerHorizontalAlign>
+                    <showInFooter>true</showInFooter>
+                    <extInfo xsi:type="form:InputFieldExtInfo">
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <wrap>true</wrap>
+                      <chooseType>true</chooseType>
+                      <typeDomainEnabled>true</typeDomainEnabled>
+                      <textEdit>true</textEdit>
+                      <textSize>Normal</textSize>
+                    </extInfo>
+                  </items>
+                  <autoCommandBar>
+                    <name>ItemListCommandBar</name>
+                    <id>608</id>
+                    <horizontalAlign>Left</horizontalAlign>
+                  </autoCommandBar>
+                  <handlers>
+                    <event>OnActivateRow</event>
+                    <name>ItemListOnActivateRow</name>
+                  </handlers>
+                  <handlers>
+                    <event>Drag</event>
+                    <name>ItemListDrag</name>
+                  </handlers>
+                  <handlers>
+                    <event>OnStartEdit</event>
+                    <name>ItemListOnStartEdit</name>
+                  </handlers>
+                  <handlers>
+                    <event>AfterDeleteRow</event>
+                    <name>ItemListAfterDeleteRow</name>
+                  </handlers>
+                  <handlers>
+                    <event>OnChange</event>
+                    <name>ItemListOnChange</name>
+                  </handlers>
+                  <searchStringAddition>
+                    <name>ItemListSearchString</name>
+                    <id>610</id>
+                    <extendedTooltip>
+                      <name>ItemListSearchStringExtendedTooltip</name>
+                      <id>612</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>ItemListSearchStringContextMenu</name>
+                      <id>611</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <source>ItemList</source>
+                    <extInfo xsi:type="form:SearchStringAdditionExtInfo">
+                      <autoMaxWidth>true</autoMaxWidth>
+                    </extInfo>
+                  </searchStringAddition>
+                  <viewStatusAddition>
+                    <name>ItemListViewStatus</name>
+                    <id>613</id>
+                    <extendedTooltip>
+                      <name>ItemListViewStatusExtendedTooltip</name>
+                      <id>615</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>ItemListViewStatusContextMenu</name>
+                      <id>614</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <type>ViewStatusAddition</type>
+                    <source>ItemList</source>
+                    <extInfo xsi:type="form:ViewStatusAdditionExtInfo">
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <horizontalLocation>Left</horizontalLocation>
+                    </extInfo>
+                  </viewStatusAddition>
+                  <searchControlAddition>
+                    <name>ItemListSearchControl</name>
+                    <id>616</id>
+                    <extendedTooltip>
+                      <name>ItemListSearchControlExtendedTooltip</name>
+                      <id>618</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>ItemListSearchControlContextMenu</name>
+                      <id>617</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <type>SearchControlAddition</type>
+                    <source>ItemList</source>
+                    <extInfo xsi:type="form:SearchControlAdditionExtInfo">
+                      <autoMaxWidth>true</autoMaxWidth>
+                    </extInfo>
+                  </searchControlAddition>
+                  <extendedTooltip>
+                    <name>ItemListExtendedTooltip</name>
+                    <id>609</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>ItemListContextMenu</name>
+                    <id>607</id>
+                    <items xsi:type="form:Button">
+                      <name>ItemListContextMenuSetSpecialOffersAtRow</name>
+                      <id>966</id>
+                      <visible>true</visible>
+                      <enabled>true</enabled>
+                      <userVisible>
+                        <common>true</common>
+                      </userVisible>
+                      <extendedTooltip>
+                        <name>ItemListContextMenuSetSpecialOffersAtRowExtendedTooltip</name>
+                        <id>967</id>
+                        <type>Label</type>
+                        <autoMaxWidth>true</autoMaxWidth>
+                        <autoMaxHeight>true</autoMaxHeight>
+                        <extInfo xsi:type="form:LabelDecorationExtInfo">
+                          <horizontalAlign>Left</horizontalAlign>
+                        </extInfo>
+                      </extendedTooltip>
+                      <commandName>Form.Command.SetSpecialOffersAtRow</commandName>
+                      <buttonImportance>Normal</buttonImportance>
+                      <representation>Auto</representation>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <placementArea>UserCmds</placementArea>
+                      <representationInContextMenu>Auto</representationInContextMenu>
+                    </items>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <changeRowSet>true</changeRowSet>
+                  <changeRowOrder>true</changeRowOrder>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <autoMaxRowsCount>true</autoMaxRowsCount>
+                  <selectionMode>MultiRow</selectionMode>
+                  <header>true</header>
+                  <headerHeight>1</headerHeight>
+                  <footerHeight>1</footerHeight>
+                  <horizontalScrollBar>AutoUse</horizontalScrollBar>
+                  <verticalScrollBar>AutoUse</verticalScrollBar>
+                  <horizontalLines>true</horizontalLines>
+                  <verticalLines>true</verticalLines>
+                  <autoInsertNewRow>true</autoInsertNewRow>
+                  <searchOnInput>Auto</searchOnInput>
+                  <initialListView>Auto</initialListView>
+                  <horizontalStretch>true</horizontalStretch>
+                  <verticalStretch>true</verticalStretch>
+                  <enableStartDrag>true</enableStartDrag>
+                  <enableDrag>true</enableDrag>
+                  <fileDragMode>AsFileRef</fileDragMode>
+                  <borderColor xsi:type="core:ColorDef">
+                    <red>255</red>
+                    <green>255</green>
+                    <blue>255</blue>
+                  </borderColor>
+                  <autoMaxCardHeight>true</autoMaxCardHeight>
+                  <rowFilter xsi:type="core:UndefinedValue"/>
+                </items>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <title>
+                  <key>en</key>
+                  <value>Item list page</value>
+                </title>
+                <title>
+                  <key>tr</key>
+                  <value>Malzeme liste sayfası</value>
+                </title>
+                <title>
+                  <key>ru</key>
+                  <value>Товары</value>
+                </title>
+                <extendedTooltip>
+                  <name>ItemListPageExtendedTooltip</name>
+                  <id>976</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <type>Page</type>
+                <extInfo xsi:type="form:PageGroupExtInfo">
+                  <group>Vertical</group>
+                  <showTitle>auto</showTitle>
+                  <scrollOnCompress>false</scrollOnCompress>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormGroup">
+                <name>SerialNumbersPage</name>
+                <id>977</id>
+                <items xsi:type="form:Table">
+                  <name>SerialLotNumbersTree</name>
+                  <id>979</id>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <dataPath xsi:type="form:DataPath">
+                    <segments>SerialLotNumbersTree</segments>
+                  </dataPath>
+                  <titleLocation>None</titleLocation>
+                  <items xsi:type="form:FormField">
+                    <name>SerialLotNumbersTreeItem</name>
+                    <id>995</id>
+                    <visible>true</visible>
+                    <enabled>true</enabled>
+                    <userVisible>
+                      <common>true</common>
+                    </userVisible>
+                    <dataPath xsi:type="form:DataPath">
+                      <segments>SerialLotNumbersTree.Item</segments>
+                    </dataPath>
+                    <extendedTooltip>
+                      <name>SerialLotNumbersTreeItemExtendedTooltip</name>
+                      <id>997</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>SerialLotNumbersTreeItemContextMenu</name>
+                      <id>996</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <type>InputField</type>
+                    <editMode>Enter</editMode>
+                    <showInHeader>true</showInHeader>
+                    <headerHorizontalAlign>Left</headerHorizontalAlign>
+                    <showInFooter>true</showInFooter>
+                    <extInfo xsi:type="form:InputFieldExtInfo">
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <wrap>true</wrap>
+                      <chooseType>true</chooseType>
+                      <typeDomainEnabled>true</typeDomainEnabled>
+                      <textEdit>true</textEdit>
+                      <textSize>Normal</textSize>
+                    </extInfo>
+                  </items>
+                  <items xsi:type="form:FormField">
+                    <name>SerialLotNumbersTreeItemKey</name>
+                    <id>998</id>
+                    <visible>true</visible>
+                    <enabled>true</enabled>
+                    <userVisible>
+                      <common>true</common>
+                    </userVisible>
+                    <dataPath xsi:type="form:DataPath">
+                      <segments>SerialLotNumbersTree.ItemKey</segments>
+                    </dataPath>
+                    <extendedTooltip>
+                      <name>SerialLotNumbersTreeItemKeyExtendedTooltip</name>
+                      <id>1000</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>SerialLotNumbersTreeItemKeyContextMenu</name>
+                      <id>999</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <type>InputField</type>
+                    <editMode>Enter</editMode>
+                    <showInHeader>true</showInHeader>
+                    <headerHorizontalAlign>Left</headerHorizontalAlign>
+                    <showInFooter>true</showInFooter>
+                    <extInfo xsi:type="form:InputFieldExtInfo">
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <wrap>true</wrap>
+                      <chooseType>true</chooseType>
+                      <typeDomainEnabled>true</typeDomainEnabled>
+                      <textEdit>true</textEdit>
+                      <textSize>Normal</textSize>
+                    </extInfo>
+                  </items>
+                  <items xsi:type="form:FormField">
+                    <name>SerialLotNumbersTreeSerialLotNumber</name>
+                    <id>1001</id>
+                    <visible>true</visible>
+                    <enabled>true</enabled>
+                    <userVisible>
+                      <common>true</common>
+                    </userVisible>
+                    <dataPath xsi:type="form:DataPath">
+                      <segments>SerialLotNumbersTree.SerialLotNumber</segments>
+                    </dataPath>
+                    <extendedTooltip>
+                      <name>SerialLotNumbersTreeSerialLotNumberExtendedTooltip</name>
+                      <id>1003</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>SerialLotNumbersTreeSerialLotNumberContextMenu</name>
+                      <id>1002</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <type>InputField</type>
+                    <editMode>Enter</editMode>
+                    <showInHeader>true</showInHeader>
+                    <headerHorizontalAlign>Left</headerHorizontalAlign>
+                    <showInFooter>true</showInFooter>
+                    <extInfo xsi:type="form:InputFieldExtInfo">
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <wrap>true</wrap>
+                      <chooseType>true</chooseType>
+                      <typeDomainEnabled>true</typeDomainEnabled>
+                      <textEdit>true</textEdit>
+                      <textSize>Normal</textSize>
+                    </extInfo>
+                  </items>
+                  <items xsi:type="form:FormField">
+                    <name>SerialLotNumbersTreeQuantity</name>
+                    <id>1004</id>
+                    <visible>true</visible>
+                    <enabled>true</enabled>
+                    <userVisible>
+                      <common>true</common>
+                    </userVisible>
+                    <dataPath xsi:type="form:DataPath">
+                      <segments>SerialLotNumbersTree.Quantity</segments>
+                    </dataPath>
+                    <extendedTooltip>
+                      <name>SerialLotNumbersTreeQuantityExtendedTooltip</name>
+                      <id>1006</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>SerialLotNumbersTreeQuantityContextMenu</name>
+                      <id>1005</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <type>InputField</type>
+                    <editMode>Enter</editMode>
+                    <showInHeader>true</showInHeader>
+                    <headerHorizontalAlign>Left</headerHorizontalAlign>
+                    <showInFooter>true</showInFooter>
+                    <extInfo xsi:type="form:InputFieldExtInfo">
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <wrap>true</wrap>
+                      <chooseType>true</chooseType>
+                      <typeDomainEnabled>true</typeDomainEnabled>
+                      <textEdit>true</textEdit>
+                      <textSize>Normal</textSize>
+                    </extInfo>
+                  </items>
+                  <items xsi:type="form:FormField">
+                    <name>SerialLotNumbersTreeItemKeyQuantity</name>
+                    <id>1010</id>
+                    <visible>true</visible>
+                    <enabled>true</enabled>
+                    <userVisible>
+                      <common>true</common>
+                    </userVisible>
+                    <dataPath xsi:type="form:DataPath">
+                      <segments>SerialLotNumbersTree.ItemKeyQuantity</segments>
+                    </dataPath>
+                    <extendedTooltip>
+                      <name>SerialLotNumbersTreeItemKeyQuantityExtendedTooltip</name>
+                      <id>1012</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>SerialLotNumbersTreeItemKeyQuantityContextMenu</name>
+                      <id>1011</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <type>InputField</type>
+                    <editMode>Enter</editMode>
+                    <showInHeader>true</showInHeader>
+                    <headerHorizontalAlign>Left</headerHorizontalAlign>
+                    <showInFooter>true</showInFooter>
+                    <extInfo xsi:type="form:InputFieldExtInfo">
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <wrap>true</wrap>
+                      <chooseType>true</chooseType>
+                      <typeDomainEnabled>true</typeDomainEnabled>
+                      <textEdit>true</textEdit>
+                      <textSize>Normal</textSize>
+                    </extInfo>
+                  </items>
+                  <autoCommandBar>
+                    <name>SerialLotNumbersTreeCommandBar</name>
+                    <id>980</id>
+                    <horizontalAlign>Left</horizontalAlign>
+                  </autoCommandBar>
+                  <searchStringAddition>
+                    <name>SerialLotNumbersTreeSearchString</name>
+                    <id>983</id>
+                    <extendedTooltip>
+                      <name>SerialLotNumbersTreeSearchStringExtendedTooltip</name>
+                      <id>985</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>SerialLotNumbersTreeSearchStringContextMenu</name>
+                      <id>984</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <source>SerialLotNumbersTree</source>
+                    <extInfo xsi:type="form:SearchStringAdditionExtInfo">
+                      <autoMaxWidth>true</autoMaxWidth>
+                    </extInfo>
+                  </searchStringAddition>
+                  <viewStatusAddition>
+                    <name>SerialLotNumbersTreeViewStatus</name>
+                    <id>989</id>
+                    <extendedTooltip>
+                      <name>SerialLotNumbersTreeViewStatusExtendedTooltip</name>
+                      <id>991</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>SerialLotNumbersTreeViewStatusContextMenu</name>
+                      <id>990</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <type>ViewStatusAddition</type>
+                    <source>SerialLotNumbersTree</source>
+                    <extInfo xsi:type="form:ViewStatusAdditionExtInfo">
+                      <autoMaxWidth>true</autoMaxWidth>
+                    </extInfo>
+                  </viewStatusAddition>
+                  <searchControlAddition>
+                    <name>SerialLotNumbersTreeSearchControl</name>
+                    <id>986</id>
+                    <extendedTooltip>
+                      <name>SerialLotNumbersTreeSearchControlExtendedTooltip</name>
+                      <id>988</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <contextMenu>
+                      <name>SerialLotNumbersTreeSearchControlContextMenu</name>
+                      <id>987</id>
+                      <autoFill>true</autoFill>
+                    </contextMenu>
+                    <type>SearchControlAddition</type>
+                    <source>SerialLotNumbersTree</source>
+                    <extInfo xsi:type="form:SearchControlAdditionExtInfo">
+                      <autoMaxWidth>true</autoMaxWidth>
+                    </extInfo>
+                  </searchControlAddition>
+                  <extendedTooltip>
+                    <name>SerialLotNumbersTreeExtendedTooltip</name>
+                    <id>982</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>SerialLotNumbersTreeContextMenu</name>
+                    <id>981</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <representation>Tree</representation>
+                  <readOnly>true</readOnly>
+                  <changeRowSet>true</changeRowSet>
+                  <changeRowOrder>true</changeRowOrder>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <autoMaxRowsCount>true</autoMaxRowsCount>
+                  <selectionMode>MultiRow</selectionMode>
+                  <headerHeight>1</headerHeight>
+                  <footerHeight>1</footerHeight>
+                  <horizontalScrollBar>AutoUse</horizontalScrollBar>
+                  <verticalScrollBar>AutoUse</verticalScrollBar>
+                  <horizontalLines>true</horizontalLines>
+                  <verticalLines>true</verticalLines>
+                  <useAlternationRowColorBWA>false</useAlternationRowColorBWA>
+                  <searchOnInput>Auto</searchOnInput>
+                  <initialListView>Auto</initialListView>
+                  <horizontalStretch>true</horizontalStretch>
+                  <verticalStretch>true</verticalStretch>
+                  <fileDragMode>AsFileRef</fileDragMode>
+                  <autoMaxCardHeight>true</autoMaxCardHeight>
+                </items>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <title>
+                  <key>en</key>
+                  <value>Serial numbers page</value>
+                </title>
+                <title>
+                  <key>tr</key>
+                  <value>Seri lot numara sayfası</value>
+                </title>
+                <title>
+                  <key>ru</key>
+                  <value>Серийные номера</value>
+                </title>
+                <extendedTooltip>
+                  <name>SerialNumbersPageExtendedTooltip</name>
+                  <id>978</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <type>Page</type>
+                <extInfo xsi:type="form:PageGroupExtInfo">
+                  <group>Vertical</group>
+                  <showTitle>auto</showTitle>
+                  <scrollOnCompress>false</scrollOnCompress>
+                </extInfo>
+              </items>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <title>
+                <key>en</key>
+                <value>Group table page</value>
+              </title>
+              <title>
+                <key>tr</key>
+                <value>Grup tablo sayfası</value>
+              </title>
+              <title>
+                <key>ru</key>
+                <value>Группа таблица страница</value>
+              </title>
+              <extendedTooltip>
+                <name>GroupTablePageExtendedTooltip</name>
+                <id>974</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <type>Pages</type>
+              <extInfo xsi:type="form:PagesGroupExtInfo">
+                <pagesRepresentation>TabsOnTop</pagesRepresentation>
+                <currentRowUse>Auto</currentRowUse>
+              </extInfo>
+            </items>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <extendedTooltip>
+              <name>Group2ExtendedTooltip</name>
+              <id>658</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualGroup</type>
+            <extInfo xsi:type="form:UsualGroupExtInfo">
+              <group>Vertical</group>
+              <behavior>Auto</behavior>
+              <showLeftMargin>true</showLeftMargin>
+              <united>true</united>
+              <throughAlign>Auto</throughAlign>
+              <currentRowUse>Auto</currentRowUse>
+            </extInfo>
+          </items>
+          <items xsi:type="form:FormGroup">
+            <name>GroupTotal</name>
+            <id>646</id>
+            <items xsi:type="form:FormGroup">
+              <name>GroupTotalQuantity</name>
+              <id>936</id>
+              <items xsi:type="form:FormField">
+                <name>ItemListTotalQuantity</name>
+                <id>840</id>
+                <title>
+                  <key>de</key>
+                  <value>Erwartete Anzahl</value>
+                </title>
+                <title>
+                  <key>tr</key>
+                  <value>Miktar</value>
+                </title>
+                <title>
+                  <key>en</key>
+                  <value>Quantity</value>
+                </title>
+                <title>
+                  <key>fr</key>
+                  <value>Quantité</value>
+                </title>
+                <title>
+                  <key>ru</key>
+                  <value>Количество</value>
+                </title>
+                <titleTextColor xsi:type="core:ColorRef">
+                  <color>Web.DarkGreen</color>
+                </titleTextColor>
+                <titleFont xsi:type="core:FontDef">
+                  <height>20.0</height>
+                </titleFont>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>Object.ItemList.TotalQuantity</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>ItemListTotalQuantityExtendedTooltip</name>
+                  <id>842</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ItemListTotalQuantityContextMenu</name>
+                  <id>841</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <readOnly>true</readOnly>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <textColor xsi:type="core:ColorRef">
+                    <color>Web.Green</color>
+                  </textColor>
+                  <font xsi:type="core:FontDef">
+                    <height>20.0</height>
+                  </font>
+                </extInfo>
+              </items>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>GroupTotalQuantityExtendedTooltip</name>
+                <id>937</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <type>UsualGroup</type>
+              <extInfo xsi:type="form:UsualGroupExtInfo">
+                <group>HorizontalIfPossible</group>
+                <behavior>Auto</behavior>
+                <showLeftMargin>true</showLeftMargin>
+                <united>true</united>
+                <backColor xsi:type="core:ColorRef">
+                  <color>Web.SeaShell</color>
+                </backColor>
+                <throughAlign>Auto</throughAlign>
+                <currentRowUse>Auto</currentRowUse>
+              </extInfo>
+            </items>
+            <items xsi:type="form:FormGroup">
+              <name>GroupTotalOfferAmount</name>
+              <id>938</id>
+              <items xsi:type="form:FormField">
+                <name>ItemListTotalOffersAmount</name>
+                <id>843</id>
+                <title>
+                  <key>de</key>
+                  <value>Angebot</value>
+                </title>
+                <title>
+                  <key>tr</key>
+                  <value>Iskonto</value>
+                </title>
+                <title>
+                  <key>en</key>
+                  <value>Offer</value>
+                </title>
+                <title>
+                  <key>fr</key>
+                  <value>Offre</value>
+                </title>
+                <title>
+                  <key>ru</key>
+                  <value>Скидка</value>
+                </title>
+                <titleTextColor xsi:type="core:ColorRef">
+                  <color>Web.DarkGreen</color>
+                </titleTextColor>
+                <titleFont xsi:type="core:FontDef">
+                  <height>20.0</height>
+                </titleFont>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>Object.ItemList.TotalOffersAmount</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>ItemListTotalOffersAmountExtendedTooltip</name>
+                  <id>845</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ItemListTotalOffersAmountContextMenu</name>
+                  <id>844</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <readOnly>true</readOnly>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <textColor xsi:type="core:ColorRef">
+                    <color>Web.Green</color>
+                  </textColor>
+                  <font xsi:type="core:FontDef">
+                    <height>20.0</height>
+                  </font>
+                </extInfo>
+              </items>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>GroupTotalOfferAmountExtendedTooltip</name>
+                <id>939</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <type>UsualGroup</type>
+              <extInfo xsi:type="form:UsualGroupExtInfo">
+                <group>HorizontalIfPossible</group>
+                <behavior>Auto</behavior>
+                <showLeftMargin>true</showLeftMargin>
+                <united>true</united>
+                <backColor xsi:type="core:ColorRef">
+                  <color>Web.Cream</color>
+                </backColor>
+                <throughAlign>Auto</throughAlign>
+                <currentRowUse>Auto</currentRowUse>
+              </extInfo>
+            </items>
+            <items xsi:type="form:FormGroup">
+              <name>GroupTotalTotalAmmount</name>
+              <id>940</id>
+              <items xsi:type="form:FormField">
+                <name>ItemListTotalTotalAmount</name>
+                <id>846</id>
+                <title>
+                  <key>de</key>
+                  <value>Insgesamt</value>
+                </title>
+                <title>
+                  <key>tr</key>
+                  <value>Toplam</value>
+                </title>
+                <title>
+                  <key>en</key>
+                  <value>Total</value>
+                </title>
+                <title>
+                  <key>fr</key>
+                  <value>Total</value>
+                </title>
+                <title>
+                  <key>ru</key>
+                  <value>Итого</value>
+                </title>
+                <titleTextColor xsi:type="core:ColorRef">
+                  <color>Web.DarkGreen</color>
+                </titleTextColor>
+                <titleFont xsi:type="core:FontDef">
+                  <height>20.0</height>
+                </titleFont>
+                <visible>true</visible>
+                <enabled>true</enabled>
+                <userVisible>
+                  <common>true</common>
+                </userVisible>
+                <dataPath xsi:type="form:DataPath">
+                  <segments>Object.ItemList.TotalTotalAmount</segments>
+                </dataPath>
+                <extendedTooltip>
+                  <name>ItemListTotalTotalAmountExtendedTooltip</name>
+                  <id>848</id>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </extendedTooltip>
+                <contextMenu>
+                  <name>ItemListTotalTotalAmountContextMenu</name>
+                  <id>847</id>
+                  <autoFill>true</autoFill>
+                </contextMenu>
+                <type>LabelField</type>
+                <readOnly>true</readOnly>
+                <editMode>Enter</editMode>
+                <showInHeader>true</showInHeader>
+                <headerHorizontalAlign>Left</headerHorizontalAlign>
+                <showInFooter>true</showInFooter>
+                <extInfo xsi:type="form:LabelFieldExtInfo">
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <textColor xsi:type="core:ColorRef">
+                    <color>Web.Green</color>
+                  </textColor>
+                  <font xsi:type="core:FontDef">
+                    <height>20.0</height>
+                  </font>
+                </extInfo>
+              </items>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>GroupTotalTotalAmmountExtendedTooltip</name>
+                <id>941</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <type>UsualGroup</type>
+              <extInfo xsi:type="form:UsualGroupExtInfo">
+                <group>HorizontalIfPossible</group>
+                <behavior>Auto</behavior>
+                <showLeftMargin>true</showLeftMargin>
+                <united>true</united>
+                <backColor xsi:type="core:ColorRef">
+                  <color>Web.OldLace</color>
+                </backColor>
+                <throughAlign>Auto</throughAlign>
+                <currentRowUse>Auto</currentRowUse>
+              </extInfo>
+            </items>
+            <items xsi:type="form:Decoration">
+              <name>Decoration2</name>
+              <id>849</id>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>Decoration2ExtendedTooltip</name>
+                <id>851</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <contextMenu>
+                <name>Decoration2ContextMenu</name>
+                <id>850</id>
+                <autoFill>true</autoFill>
+              </contextMenu>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <horizontalStretch>true</horizontalStretch>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </items>
+            <items xsi:type="form:Decoration">
+              <name>Decoration1</name>
+              <id>654</id>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>Decoration1ExtendedTooltip</name>
+                <id>656</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <contextMenu>
+                <name>Decoration1ContextMenu</name>
+                <id>655</id>
+                <autoFill>true</autoFill>
+              </contextMenu>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <horizontalStretch>true</horizontalStretch>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </items>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <title>
+              <key>de</key>
+              <value>Gruppe insgesamt</value>
+            </title>
+            <title>
+              <key>tr</key>
+              <value>Toplamı gruplandı</value>
+            </title>
+            <title>
+              <key>en</key>
+              <value>Group total</value>
+            </title>
+            <title>
+              <key>fr</key>
+              <value>Groupe Total</value>
+            </title>
+            <title>
+              <key>ru</key>
+              <value>Группа итого</value>
+            </title>
+            <toolTip>
+              <key>de</key>
+              <value>Gruppe insgesamt</value>
+            </toolTip>
+            <toolTip>
+              <key>tr</key>
+              <value>Toplamı gruplandı</value>
+            </toolTip>
+            <toolTip>
+              <key>en</key>
+              <value>Group total</value>
+            </toolTip>
+            <toolTip>
+              <key>fr</key>
+              <value>Groupe Total</value>
+            </toolTip>
+            <toolTip>
+              <key>ru</key>
+              <value>Группа итого</value>
+            </toolTip>
+            <readOnly>true</readOnly>
+            <horizontalStretch>true</horizontalStretch>
+            <extendedTooltip>
+              <name>GroupTotalExtendedTooltip</name>
+              <id>647</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualGroup</type>
+            <extInfo xsi:type="form:UsualGroupExtInfo">
+              <group>AlwaysHorizontal</group>
+              <behavior>Auto</behavior>
+              <showLeftMargin>true</showLeftMargin>
+              <united>true</united>
+              <throughAlign>Auto</throughAlign>
+              <currentRowUse>Auto</currentRowUse>
+            </extInfo>
+          </items>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <horizontalStretch>true</horizontalStretch>
+          <extendedTooltip>
+            <name>Group3ExtendedTooltip</name>
+            <id>660</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <type>UsualGroup</type>
+          <extInfo xsi:type="form:UsualGroupExtInfo">
+            <group>Vertical</group>
+            <behavior>Auto</behavior>
+            <showLeftMargin>true</showLeftMargin>
+            <united>true</united>
+            <throughAlign>Auto</throughAlign>
+            <currentRowUse>Auto</currentRowUse>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormGroup">
+          <name>GroupPickupItems</name>
+          <id>663</id>
+          <items xsi:type="form:Table">
+            <name>ItemsPickup</name>
+            <id>665</id>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>ItemsPickup</segments>
+            </dataPath>
+            <titleLocation>None</titleLocation>
+            <excludedCommands>CancelSearch</excludedCommands>
+            <excludedCommands>Change</excludedCommands>
+            <excludedCommands>ChangeHistory</excludedCommands>
+            <excludedCommands>Copy</excludedCommands>
+            <excludedCommands>CopyToClipboard</excludedCommands>
+            <excludedCommands>Create</excludedCommands>
+            <excludedCommands>Delete</excludedCommands>
+            <excludedCommands>DynamicListStandardSettings</excludedCommands>
+            <excludedCommands>Find</excludedCommands>
+            <excludedCommands>FindByCurrentValue</excludedCommands>
+            <excludedCommands>ListSettings</excludedCommands>
+            <excludedCommands>LoadDynamicListSettings</excludedCommands>
+            <excludedCommands>OutputList</excludedCommands>
+            <excludedCommands>Refresh</excludedCommands>
+            <excludedCommands>SaveDynamicListSettings</excludedCommands>
+            <excludedCommands>SearchEverywhere</excludedCommands>
+            <excludedCommands>SearchHistory</excludedCommands>
+            <excludedCommands>SetDeletionMark</excludedCommands>
+            <excludedCommands>ShowMultipleSelection</excludedCommands>
+            <items xsi:type="form:FormField">
+              <name>ItemsPickupItem</name>
+              <id>827</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <dataPath xsi:type="form:DataPath">
+                <segments>ItemsPickup.Item</segments>
+              </dataPath>
+              <extendedTooltip>
+                <name>ItemsPickupItemExtendedTooltip</name>
+                <id>829</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <contextMenu>
+                <name>ItemsPickupItemContextMenu</name>
+                <id>828</id>
+                <autoFill>true</autoFill>
+              </contextMenu>
+              <type>InputField</type>
+              <readOnly>true</readOnly>
+              <editMode>Enter</editMode>
+              <showInHeader>true</showInHeader>
+              <headerHorizontalAlign>Left</headerHorizontalAlign>
+              <showInFooter>true</showInFooter>
+              <extInfo xsi:type="form:InputFieldExtInfo">
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <wrap>true</wrap>
+                <chooseType>true</chooseType>
+                <typeDomainEnabled>true</typeDomainEnabled>
+                <textEdit>true</textEdit>
+                <textSize>Normal</textSize>
+              </extInfo>
+            </items>
+            <autoCommandBar>
+              <name>ItemsPickupCommandBar</name>
+              <id>667</id>
+              <horizontalAlign>Left</horizontalAlign>
+              <autoFill>true</autoFill>
+            </autoCommandBar>
+            <handlers>
+              <event>Selection</event>
+              <name>ItemsPickupSelection</name>
+            </handlers>
+            <handlers>
+              <event>OnActivateRow</event>
+              <name>ItemsPickupOnActivateRow</name>
+            </handlers>
+            <searchStringAddition>
+              <name>ItemsPickupSearchString</name>
+              <id>669</id>
+              <extendedTooltip>
+                <name>ItemsPickupSearchStringExtendedTooltip</name>
+                <id>671</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <contextMenu>
+                <name>ItemsPickupSearchStringContextMenu</name>
+                <id>670</id>
+                <autoFill>true</autoFill>
+              </contextMenu>
+              <source>ItemsPickup</source>
+              <extInfo xsi:type="form:SearchStringAdditionExtInfo">
+                <autoMaxWidth>true</autoMaxWidth>
+                <horizontalStretch>true</horizontalStretch>
+              </extInfo>
+            </searchStringAddition>
+            <viewStatusAddition>
+              <name>ItemsPickupViewStatus</name>
+              <id>672</id>
+              <extendedTooltip>
+                <name>ItemsPickupViewStatusExtendedTooltip</name>
+                <id>674</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <contextMenu>
+                <name>ItemsPickupViewStatusContextMenu</name>
+                <id>673</id>
+                <autoFill>true</autoFill>
+              </contextMenu>
+              <type>ViewStatusAddition</type>
+              <source>ItemsPickup</source>
+              <extInfo xsi:type="form:ViewStatusAdditionExtInfo">
+                <autoMaxWidth>true</autoMaxWidth>
+                <horizontalLocation>Left</horizontalLocation>
+              </extInfo>
+            </viewStatusAddition>
+            <searchControlAddition>
+              <name>ItemsPickupSearchControl</name>
+              <id>675</id>
+              <extendedTooltip>
+                <name>ItemsPickupSearchControlExtendedTooltip</name>
+                <id>677</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <contextMenu>
+                <name>ItemsPickupSearchControlContextMenu</name>
+                <id>676</id>
+                <autoFill>true</autoFill>
+              </contextMenu>
+              <type>SearchControlAddition</type>
+              <source>ItemsPickup</source>
+              <extInfo xsi:type="form:SearchControlAdditionExtInfo">
+                <autoMaxWidth>true</autoMaxWidth>
+              </extInfo>
+            </searchControlAddition>
+            <extendedTooltip>
+              <name>ItemsPickupExtendedTooltip</name>
+              <id>668</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <contextMenu>
+              <name>ItemsPickupContextMenu</name>
+              <id>666</id>
+              <autoFill>true</autoFill>
+            </contextMenu>
+            <representation>HierarchicalList</representation>
+            <changeRowSet>true</changeRowSet>
+            <changeRowOrder>true</changeRowOrder>
+            <autoMaxWidth>true</autoMaxWidth>
+            <height>10</height>
+            <autoMaxHeight>true</autoMaxHeight>
+            <autoMaxRowsCount>true</autoMaxRowsCount>
+            <selectionMode>MultiRow</selectionMode>
+            <headerHeight>1</headerHeight>
+            <footerHeight>1</footerHeight>
+            <horizontalScrollBar>AutoUse</horizontalScrollBar>
+            <verticalScrollBar>AutoUse</verticalScrollBar>
+            <horizontalLines>true</horizontalLines>
+            <verticalLines>true</verticalLines>
+            <searchOnInput>Auto</searchOnInput>
+            <initialListView>Auto</initialListView>
+            <horizontalStretch>true</horizontalStretch>
+            <verticalStretch>true</verticalStretch>
+            <enableStartDrag>true</enableStartDrag>
+            <fileDragMode>AsFileRef</fileDragMode>
+            <rowPictureDataPath xsi:type="form:DataPath">
+              <segments>ItemsPickup.DefaultPicture</segments>
+            </rowPictureDataPath>
+            <autoMaxCardHeight>true</autoMaxCardHeight>
+            <extInfo xsi:type="form:DynamicListTableExtInfo">
+              <autoRefreshPeriod>60</autoRefreshPeriod>
+              <period>
+                <startDate>0001-01-01T00:00:00</startDate>
+                <endDate>0001-01-01T00:00:00</endDate>
+              </period>
+              <topLevelParent xsi:type="core:UndefinedValue"/>
+              <showRoot>true</showRoot>
+              <allowGettingCurrentRowURL>true</allowGettingCurrentRowURL>
+            </extInfo>
+          </items>
+          <items xsi:type="form:Table">
+            <name>ItemKeysPickup</name>
+            <id>879</id>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>ItemKeysPickup</segments>
+            </dataPath>
+            <titleLocation>None</titleLocation>
+            <excludedCommands>Add</excludedCommands>
+            <excludedCommands>CancelSearch</excludedCommands>
+            <excludedCommands>Change</excludedCommands>
+            <excludedCommands>Copy</excludedCommands>
+            <excludedCommands>CopyToClipboard</excludedCommands>
+            <excludedCommands>Delete</excludedCommands>
+            <excludedCommands>EndEdit</excludedCommands>
+            <excludedCommands>MoveDown</excludedCommands>
+            <excludedCommands>MoveUp</excludedCommands>
+            <excludedCommands>OutputList</excludedCommands>
+            <excludedCommands>SelectAll</excludedCommands>
+            <excludedCommands>ShowMultipleSelection</excludedCommands>
+            <excludedCommands>ShowRowRearrangement</excludedCommands>
+            <excludedCommands>SortListAsc</excludedCommands>
+            <excludedCommands>SortListDesc</excludedCommands>
+            <items xsi:type="form:FormField">
+              <name>ItemKeysPickupRef</name>
+              <id>892</id>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <dataPath xsi:type="form:DataPath">
+                <segments>ItemKeysPickup.Ref</segments>
+              </dataPath>
+              <extendedTooltip>
+                <name>ItemKeysPickupRefExtendedTooltip</name>
+                <id>894</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <contextMenu>
+                <name>ItemKeysPickupRefContextMenu</name>
+                <id>893</id>
+                <autoFill>true</autoFill>
+              </contextMenu>
+              <type>InputField</type>
+              <editMode>Enter</editMode>
+              <showInHeader>true</showInHeader>
+              <headerHorizontalAlign>Left</headerHorizontalAlign>
+              <showInFooter>true</showInFooter>
+              <extInfo xsi:type="form:InputFieldExtInfo">
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <wrap>true</wrap>
+                <chooseType>true</chooseType>
+                <typeDomainEnabled>true</typeDomainEnabled>
+                <textEdit>true</textEdit>
+                <textSize>Normal</textSize>
+              </extInfo>
+            </items>
+            <items xsi:type="form:FormField">
+              <name>ItemKeysPickupPresentation</name>
+              <id>895</id>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <dataPath xsi:type="form:DataPath">
+                <segments>ItemKeysPickup.Presentation</segments>
+              </dataPath>
+              <extendedTooltip>
+                <name>ItemKeysPickupPresentationExtendedTooltip</name>
+                <id>897</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <contextMenu>
+                <name>ItemKeysPickupPresentationContextMenu</name>
+                <id>896</id>
+                <autoFill>true</autoFill>
+              </contextMenu>
+              <type>InputField</type>
+              <readOnly>true</readOnly>
+              <editMode>Enter</editMode>
+              <showInHeader>true</showInHeader>
+              <headerHorizontalAlign>Left</headerHorizontalAlign>
+              <showInFooter>true</showInFooter>
+              <extInfo xsi:type="form:InputFieldExtInfo">
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <wrap>true</wrap>
+                <chooseType>true</chooseType>
+                <typeDomainEnabled>true</typeDomainEnabled>
+                <textEdit>true</textEdit>
+                <textSize>Normal</textSize>
+              </extInfo>
+            </items>
+            <autoCommandBar>
+              <name>ItemKeysPickupCommandBar</name>
+              <id>880</id>
+              <horizontalAlign>Left</horizontalAlign>
+            </autoCommandBar>
+            <handlers>
+              <event>Selection</event>
+              <name>ItemKeysPickupSelection</name>
+            </handlers>
+            <searchStringAddition>
+              <name>ItemKeysPickupSearchString</name>
+              <id>883</id>
+              <extendedTooltip>
+                <name>ItemKeysPickupSearchStringExtendedTooltip</name>
+                <id>885</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <contextMenu>
+                <name>ItemKeysPickupSearchStringContextMenu</name>
+                <id>884</id>
+                <autoFill>true</autoFill>
+              </contextMenu>
+              <source>ItemKeysPickup</source>
+              <extInfo xsi:type="form:SearchStringAdditionExtInfo">
+                <autoMaxWidth>true</autoMaxWidth>
+              </extInfo>
+            </searchStringAddition>
+            <viewStatusAddition>
+              <name>ItemKeysPickupViewStatus</name>
+              <id>889</id>
+              <extendedTooltip>
+                <name>ItemKeysPickupViewStatusExtendedTooltip</name>
+                <id>891</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <contextMenu>
+                <name>ItemKeysPickupViewStatusContextMenu</name>
+                <id>890</id>
+                <autoFill>true</autoFill>
+              </contextMenu>
+              <type>ViewStatusAddition</type>
+              <source>ItemKeysPickup</source>
+              <extInfo xsi:type="form:ViewStatusAdditionExtInfo">
+                <autoMaxWidth>true</autoMaxWidth>
+                <horizontalLocation>Left</horizontalLocation>
+              </extInfo>
+            </viewStatusAddition>
+            <searchControlAddition>
+              <name>ItemKeysPickupSearchControl</name>
+              <id>886</id>
+              <extendedTooltip>
+                <name>ItemKeysPickupSearchControlExtendedTooltip</name>
+                <id>888</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <contextMenu>
+                <name>ItemKeysPickupSearchControlContextMenu</name>
+                <id>887</id>
+                <autoFill>true</autoFill>
+              </contextMenu>
+              <type>SearchControlAddition</type>
+              <source>ItemKeysPickup</source>
+              <extInfo xsi:type="form:SearchControlAdditionExtInfo">
+                <autoMaxWidth>true</autoMaxWidth>
+              </extInfo>
+            </searchControlAddition>
+            <extendedTooltip>
+              <name>ItemKeysPickupExtendedTooltip</name>
+              <id>882</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <contextMenu>
+              <name>ItemKeysPickupContextMenu</name>
+              <id>881</id>
+              <autoFill>true</autoFill>
+            </contextMenu>
+            <changeRowSet>true</changeRowSet>
+            <changeRowOrder>true</changeRowOrder>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <autoMaxRowsCount>true</autoMaxRowsCount>
+            <selectionMode>MultiRow</selectionMode>
+            <headerHeight>1</headerHeight>
+            <footerHeight>1</footerHeight>
+            <horizontalScrollBar>AutoUse</horizontalScrollBar>
+            <verticalScrollBar>AutoUse</verticalScrollBar>
+            <horizontalLines>true</horizontalLines>
+            <verticalLines>true</verticalLines>
+            <useAlternationRowColorBWA>false</useAlternationRowColorBWA>
+            <searchOnInput>Auto</searchOnInput>
+            <initialListView>Auto</initialListView>
+            <horizontalStretch>true</horizontalStretch>
+            <verticalStretch>true</verticalStretch>
+            <enableStartDrag>true</enableStartDrag>
+            <fileDragMode>AsFileRef</fileDragMode>
+            <searchStringLocation>Top</searchStringLocation>
+            <viewStatusLocation>Top</viewStatusLocation>
+            <searchControlLocation>CommandBar</searchControlLocation>
+            <autoMaxCardHeight>true</autoMaxCardHeight>
+            <rowFilter xsi:type="core:UndefinedValue"/>
+          </items>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <extendedTooltip>
+            <name>GroupPickupItemsExtendedTooltip</name>
+            <id>664</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <type>UsualGroup</type>
+          <extInfo xsi:type="form:UsualGroupExtInfo">
+            <group>Vertical</group>
+            <behavior>Auto</behavior>
+            <showLeftMargin>true</showLeftMargin>
+            <united>true</united>
+            <throughAlign>Auto</throughAlign>
+            <currentRowUse>Auto</currentRowUse>
+          </extInfo>
+        </items>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <extendedTooltip>
+          <name>Group1ExtendedTooltip</name>
+          <id>635</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <type>UsualGroup</type>
+        <extInfo xsi:type="form:UsualGroupExtInfo">
+          <group>AlwaysHorizontal</group>
+          <behavior>Auto</behavior>
+          <showLeftMargin>true</showLeftMargin>
+          <united>true</united>
+          <throughAlign>Auto</throughAlign>
+          <currentRowUse>Auto</currentRowUse>
+        </extInfo>
+      </items>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <title>
+        <key>de</key>
+        <value>Gruppe links</value>
+      </title>
+      <title>
+        <key>tr</key>
+        <value>Grup (sol)</value>
+      </title>
+      <title>
+        <key>en</key>
+        <value>Group left</value>
+      </title>
+      <title>
+        <key>fr</key>
+        <value>Groupe à gauche</value>
+      </title>
+      <title>
+        <key>ru</key>
+        <value>Группировка по левому краю</value>
+      </title>
+      <toolTip>
+        <key>de</key>
+        <value>Gruppe links</value>
+      </toolTip>
+      <toolTip>
+        <key>tr</key>
+        <value>Grup (sol)</value>
+      </toolTip>
+      <toolTip>
+        <key>en</key>
+        <value>Group left</value>
+      </toolTip>
+      <toolTip>
+        <key>fr</key>
+        <value>Groupe à gauche</value>
+      </toolTip>
+      <toolTip>
+        <key>ru</key>
+        <value>Группировка по левому краю</value>
+      </toolTip>
+      <extendedTooltip>
+        <name>GroupLeftExtendedTooltip</name>
+        <id>600</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <type>UsualGroup</type>
+      <extInfo xsi:type="form:UsualGroupExtInfo">
+        <group>Vertical</group>
+        <behavior>Auto</behavior>
+        <showLeftMargin>true</showLeftMargin>
+        <united>true</united>
+        <throughAlign>Auto</throughAlign>
+        <currentRowUse>Auto</currentRowUse>
+      </extInfo>
+    </items>
+    <items xsi:type="form:FormGroup">
+      <name>GroupButtons</name>
+      <id>595</id>
+      <items xsi:type="form:FormGroup">
+        <name>GroupButtonsExit</name>
+        <id>911</id>
+        <items xsi:type="form:Button">
+          <name>CloseButton</name>
+          <id>909</id>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <extendedTooltip>
+            <name>CloseButtonExtendedTooltip</name>
+            <id>910</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <type>UsualButton</type>
+          <commandName>Form.Command.CloseButton</commandName>
+          <buttonImportance>Normal</buttonImportance>
+          <representation>Auto</representation>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <placementArea>UserCmds</placementArea>
+          <font xsi:type="core:FontDef">
+            <height>20.0</height>
+          </font>
+          <representationInContextMenu>Auto</representationInContextMenu>
+        </items>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <horizontalStretch>true</horizontalStretch>
+        <extendedTooltip>
+          <name>GroupButtonsExitExtendedTooltip</name>
+          <id>912</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <type>UsualGroup</type>
+        <extInfo xsi:type="form:UsualGroupExtInfo">
+          <group>HorizontalIfPossible</group>
+          <horizontalAlign>Right</horizontalAlign>
+          <behavior>Auto</behavior>
+          <showLeftMargin>true</showLeftMargin>
+          <united>true</united>
+          <throughAlign>Auto</throughAlign>
+          <currentRowUse>Auto</currentRowUse>
+        </extInfo>
+      </items>
+      <items xsi:type="form:FormField">
+        <name>HTMLDate</name>
+        <id>956</id>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <dataPath xsi:type="form:DataPath">
+          <segments>HTMLDate</segments>
+        </dataPath>
+        <titleLocation>None</titleLocation>
+        <extendedTooltip>
+          <name>HTMLDateExtendedTooltip</name>
+          <id>958</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>HTMLDateContextMenu</name>
+          <id>957</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <type>HTMLDocumentField</type>
+        <readOnly>true</readOnly>
+        <editMode>Enter</editMode>
+        <showInHeader>true</showInHeader>
+        <headerHorizontalAlign>Left</headerHorizontalAlign>
+        <showInFooter>true</showInFooter>
+        <extInfo xsi:type="form:HtmlFieldExtInfo">
+          <width>20</width>
+          <height>2</height>
+          <maxHeight>1</maxHeight>
+          <borderColor xsi:type="core:ColorRef">
+            <color>Style.FieldBackColor</color>
+          </borderColor>
+        </extInfo>
+      </items>
+      <items xsi:type="form:FormField">
+        <name>ItemPicture</name>
+        <id>898</id>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <dataPath xsi:type="form:DataPath">
+          <segments>ItemPicture</segments>
+        </dataPath>
+        <titleLocation>None</titleLocation>
+        <extendedTooltip>
+          <name>ItemPictureExtendedTooltip</name>
+          <id>900</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>ItemPictureContextMenu</name>
+          <id>899</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <type>PictureField</type>
+        <editMode>Enter</editMode>
+        <showInHeader>true</showInHeader>
+        <headerHorizontalAlign>Left</headerHorizontalAlign>
+        <showInFooter>true</showInFooter>
+        <extInfo xsi:type="form:ImageFieldExtInfo">
+          <width>21</width>
+          <autoMaxWidth>true</autoMaxWidth>
+          <height>9</height>
+          <autoMaxHeight>true</autoMaxHeight>
+          <border xsi:type="core:BorderDef">
+            <style>Single</style>
+            <width>1</width>
+          </border>
+          <borderColor xsi:type="core:ColorDef">
+            <red>255</red>
+            <green>255</green>
+            <blue>255</blue>
+          </borderColor>
+          <fileDragMode>AsFileRef</fileDragMode>
+        </extInfo>
+      </items>
+      <items xsi:type="form:FormGroup">
+        <name>GroupCommonButtons</name>
+        <id>901</id>
+        <items xsi:type="form:FormGroup">
+          <name>GroupCommonButtons1</name>
+          <id>903</id>
+          <items xsi:type="form:Button">
+            <name>SearchByBarcode</name>
+            <id>707</id>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <extendedTooltip>
+              <name>SearchByBarcodeExtendedTooltip</name>
+              <id>708</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualButton</type>
+            <commandName>Form.Command.SearchByBarcode</commandName>
+            <buttonImportance>Normal</buttonImportance>
+            <representation>Auto</representation>
+            <width>10</width>
+            <autoMaxWidth>true</autoMaxWidth>
+            <height>4</height>
+            <autoMaxHeight>true</autoMaxHeight>
+            <placementArea>UserCmds</placementArea>
+            <representationInContextMenu>Auto</representationInContextMenu>
+            <locationInCommandBar>InCommandBar</locationInCommandBar>
+          </items>
+          <items xsi:type="form:Button">
+            <name>SetSpecialOffersAtRow</name>
+            <id>968</id>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <extendedTooltip>
+              <name>SetSpecialOffersAtRowExtendedTooltip</name>
+              <id>969</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualButton</type>
+            <commandName>Form.Command.SetSpecialOffersAtRow</commandName>
+            <buttonImportance>Normal</buttonImportance>
+            <representation>Auto</representation>
+            <width>10</width>
+            <autoMaxWidth>true</autoMaxWidth>
+            <height>4</height>
+            <autoMaxHeight>true</autoMaxHeight>
+            <placementArea>UserCmds</placementArea>
+            <picture xsi:type="core:PictureRef">
+              <picture>CommonPicture.Share</picture>
+            </picture>
+            <representationInContextMenu>Auto</representationInContextMenu>
+          </items>
+          <items xsi:type="form:Button">
+            <name>ChangeCashier</name>
+            <id>913</id>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <extendedTooltip>
+              <name>ChangeCashierExtendedTooltip</name>
+              <id>914</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualButton</type>
+            <commandName>Form.Command.ChangeCashier</commandName>
+            <buttonImportance>Normal</buttonImportance>
+            <representation>Auto</representation>
+            <width>10</width>
+            <autoMaxWidth>true</autoMaxWidth>
+            <height>4</height>
+            <autoMaxHeight>true</autoMaxHeight>
+            <placementArea>UserCmds</placementArea>
+            <backColor xsi:type="core:ColorRef">
+              <color>Web.Ivory</color>
+            </backColor>
+            <representationInContextMenu>Auto</representationInContextMenu>
+          </items>
+          <items xsi:type="form:Button">
+            <name>CalculateOffers</name>
+            <id>917</id>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <extendedTooltip>
+              <name>CalculateOffersExtendedTooltip</name>
+              <id>918</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualButton</type>
+            <commandName>Form.Command.CalculateOffers</commandName>
+            <buttonImportance>Normal</buttonImportance>
+            <representation>Auto</representation>
+            <width>10</width>
+            <autoMaxWidth>true</autoMaxWidth>
+            <height>4</height>
+            <autoMaxHeight>true</autoMaxHeight>
+            <placementArea>UserCmds</placementArea>
+            <backColor xsi:type="core:ColorRef">
+              <color>Web.Azure</color>
+            </backColor>
+            <representationInContextMenu>Auto</representationInContextMenu>
+          </items>
+          <items xsi:type="form:Button">
+            <name>SearchCustomer</name>
+            <id>954</id>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <extendedTooltip>
+              <name>SearchCustomerExtendedTooltip</name>
+              <id>955</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualButton</type>
+            <commandName>Form.Command.SearchCustomer</commandName>
+            <buttonImportance>Normal</buttonImportance>
+            <representation>Auto</representation>
+            <width>10</width>
+            <autoMaxWidth>true</autoMaxWidth>
+            <height>4</height>
+            <autoMaxHeight>true</autoMaxHeight>
+            <placementArea>UserCmds</placementArea>
+            <representationInContextMenu>Auto</representationInContextMenu>
+          </items>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <extendedTooltip>
+            <name>GroupCommonButtons1ExtendedTooltip</name>
+            <id>904</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <type>UsualGroup</type>
+          <extInfo xsi:type="form:UsualGroupExtInfo">
+            <group>Vertical</group>
+            <behavior>Auto</behavior>
+            <showLeftMargin>true</showLeftMargin>
+            <united>true</united>
+            <throughAlign>Auto</throughAlign>
+            <currentRowUse>Auto</currentRowUse>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormGroup">
+          <name>GroupCommonButtons2</name>
+          <id>905</id>
+          <items xsi:type="form:Button">
+            <name>ItemListShowItems</name>
+            <id>661</id>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <extendedTooltip>
+              <name>ItemListShowItemsExtendedTooltip</name>
+              <id>662</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualButton</type>
+            <commandName>Form.Command.ShowItems</commandName>
+            <buttonImportance>Normal</buttonImportance>
+            <representation>Auto</representation>
+            <width>10</width>
+            <autoMaxWidth>true</autoMaxWidth>
+            <height>4</height>
+            <autoMaxHeight>true</autoMaxHeight>
+            <placementArea>UserCmds</placementArea>
+            <representationInContextMenu>Auto</representationInContextMenu>
+          </items>
+          <items xsi:type="form:Button">
+            <name>SetSpecialOffers</name>
+            <id>964</id>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <extendedTooltip>
+              <name>SetSpecialOffersExtendedTooltip</name>
+              <id>965</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualButton</type>
+            <commandName>Form.Command.SetSpecialOffers</commandName>
+            <buttonImportance>Normal</buttonImportance>
+            <representation>Auto</representation>
+            <width>10</width>
+            <autoMaxWidth>true</autoMaxWidth>
+            <height>4</height>
+            <autoMaxHeight>true</autoMaxHeight>
+            <placementArea>UserCmds</placementArea>
+            <representationInContextMenu>Auto</representationInContextMenu>
+          </items>
+          <items xsi:type="form:Button">
+            <name>CancelReceipt</name>
+            <id>915</id>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <extendedTooltip>
+              <name>CancelReceiptExtendedTooltip</name>
+              <id>916</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualButton</type>
+            <commandName>Form.Command.CancelReceipt</commandName>
+            <buttonImportance>Normal</buttonImportance>
+            <representation>Auto</representation>
+            <width>10</width>
+            <autoMaxWidth>true</autoMaxWidth>
+            <height>4</height>
+            <autoMaxHeight>true</autoMaxHeight>
+            <placementArea>UserCmds</placementArea>
+            <backColor xsi:type="core:ColorRef">
+              <color>Web.Azure</color>
+            </backColor>
+            <representationInContextMenu>Auto</representationInContextMenu>
+          </items>
+          <items xsi:type="form:Button">
+            <name>PrintReceipt</name>
+            <id>921</id>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <extendedTooltip>
+              <name>PrintReceiptExtendedTooltip</name>
+              <id>922</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualButton</type>
+            <commandName>Form.Command.PrintReceipt</commandName>
+            <buttonImportance>Normal</buttonImportance>
+            <representation>Auto</representation>
+            <width>10</width>
+            <autoMaxWidth>true</autoMaxWidth>
+            <height>4</height>
+            <autoMaxHeight>true</autoMaxHeight>
+            <placementArea>UserCmds</placementArea>
+            <backColor xsi:type="core:ColorRef">
+              <color>Web.Cream</color>
+            </backColor>
+            <representationInContextMenu>Auto</representationInContextMenu>
+          </items>
+          <items xsi:type="form:Button">
+            <name>Return</name>
+            <id>919</id>
+            <visible>true</visible>
+            <enabled>false</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <extendedTooltip>
+              <name>ReturnExtendedTooltip</name>
+              <id>920</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualButton</type>
+            <commandName>Form.Command.DocReturn</commandName>
+            <buttonImportance>Normal</buttonImportance>
+            <representation>Auto</representation>
+            <width>10</width>
+            <autoMaxWidth>true</autoMaxWidth>
+            <height>4</height>
+            <autoMaxHeight>true</autoMaxHeight>
+            <placementArea>UserCmds</placementArea>
+            <backColor xsi:type="core:ColorRef">
+              <color>Web.Beige</color>
+            </backColor>
+            <representationInContextMenu>Auto</representationInContextMenu>
+          </items>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <extendedTooltip>
+            <name>GroupCommonButtons2ExtendedTooltip</name>
+            <id>906</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <type>UsualGroup</type>
+          <extInfo xsi:type="form:UsualGroupExtInfo">
+            <group>Vertical</group>
+            <behavior>Auto</behavior>
+            <showLeftMargin>true</showLeftMargin>
+            <united>true</united>
+            <throughAlign>Auto</throughAlign>
+            <currentRowUse>Auto</currentRowUse>
+          </extInfo>
+        </items>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <extendedTooltip>
+          <name>GroupCommonButtonsExtendedTooltip</name>
+          <id>902</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <type>UsualGroup</type>
+        <extInfo xsi:type="form:UsualGroupExtInfo">
+          <group>AlwaysHorizontal</group>
+          <behavior>Auto</behavior>
+          <showLeftMargin>true</showLeftMargin>
+          <united>true</united>
+          <throughAlign>Auto</throughAlign>
+          <currentRowUse>Auto</currentRowUse>
+        </extInfo>
+      </items>
+      <items xsi:type="form:Decoration">
+        <name>Decoration3</name>
+        <id>959</id>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <extendedTooltip>
+          <name>Decoration3ExtendedTooltip</name>
+          <id>961</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>Decoration3ContextMenu</name>
+          <id>960</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <verticalStretch>true</verticalStretch>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </items>
+      <items xsi:type="form:Button">
+        <name>qPayment</name>
+        <id>604</id>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <extendedTooltip>
+          <name>qPaymentExtendedTooltip</name>
+          <id>605</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <type>UsualButton</type>
+        <commandName>Form.Command.qPayment</commandName>
+        <buttonImportance>Normal</buttonImportance>
+        <representation>Auto</representation>
+        <width>21</width>
+        <autoMaxWidth>true</autoMaxWidth>
+        <height>6</height>
+        <autoMaxHeight>true</autoMaxHeight>
+        <groupVerticalAlign>Bottom</groupVerticalAlign>
+        <placementArea>UserCmds</placementArea>
+        <backColor xsi:type="core:ColorRef">
+          <color>Web.HoneyDew</color>
+        </backColor>
+        <font xsi:type="core:FontDef">
+          <height>12.0</height>
+          <bold>true</bold>
+        </font>
+        <representationInContextMenu>Auto</representationInContextMenu>
+      </items>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <title>
+        <key>de</key>
+        <value>Gruppe Schaltflächen</value>
+      </title>
+      <title>
+        <key>tr</key>
+        <value>Grup tuşları</value>
+      </title>
+      <title>
+        <key>en</key>
+        <value>Group buttons</value>
+      </title>
+      <title>
+        <key>fr</key>
+        <value>Groupe Boutons</value>
+      </title>
+      <title>
+        <key>ru</key>
+        <value>Группа кнопок</value>
+      </title>
+      <toolTip>
+        <key>de</key>
+        <value>Gruppe Schaltflächen</value>
+      </toolTip>
+      <toolTip>
+        <key>tr</key>
+        <value>Grup tuşları</value>
+      </toolTip>
+      <toolTip>
+        <key>en</key>
+        <value>Group buttons</value>
+      </toolTip>
+      <toolTip>
+        <key>fr</key>
+        <value>Groupe Boutons</value>
+      </toolTip>
+      <toolTip>
+        <key>ru</key>
+        <value>Группа кнопок</value>
+      </toolTip>
+      <verticalStretch>true</verticalStretch>
+      <extendedTooltip>
+        <name>GroupButtonsExtendedTooltip</name>
+        <id>596</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <type>UsualGroup</type>
+      <extInfo xsi:type="form:UsualGroupExtInfo">
+        <group>Vertical</group>
+        <behavior>Auto</behavior>
+        <showLeftMargin>true</showLeftMargin>
+        <united>true</united>
+        <throughAlign>Auto</throughAlign>
+        <currentRowUse>Auto</currentRowUse>
+      </extInfo>
+    </items>
+    <visible>true</visible>
+    <enabled>true</enabled>
+    <userVisible>
+      <common>true</common>
+    </userVisible>
+    <title>
+      <key>de</key>
+      <value>Hauptgruppe</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Ana grubu</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Group main</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Groupe Principal</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Основное</value>
+    </title>
+    <toolTip>
+      <key>de</key>
+      <value>Hauptgruppe</value>
+    </toolTip>
+    <toolTip>
+      <key>tr</key>
+      <value>Ana grubu</value>
+    </toolTip>
+    <toolTip>
+      <key>en</key>
+      <value>Group main</value>
+    </toolTip>
+    <toolTip>
+      <key>fr</key>
+      <value>Groupe Principal</value>
+    </toolTip>
+    <toolTip>
+      <key>ru</key>
+      <value>Основное</value>
+    </toolTip>
+    <extendedTooltip>
+      <name>GroupMainExtendedTooltip</name>
+      <id>594</id>
+      <type>Label</type>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <extInfo xsi:type="form:LabelDecorationExtInfo">
+        <horizontalAlign>Left</horizontalAlign>
+      </extInfo>
+    </extendedTooltip>
+    <type>UsualGroup</type>
+    <extInfo xsi:type="form:UsualGroupExtInfo">
+      <group>AlwaysHorizontal</group>
+      <behavior>Auto</behavior>
+      <showLeftMargin>true</showLeftMargin>
+      <united>true</united>
+      <throughAlign>Auto</throughAlign>
+      <currentRowUse>Auto</currentRowUse>
+    </extInfo>
+  </items>
+  <items xsi:type="form:FormField">
+    <name>Store</name>
+    <id>859</id>
+    <enabled>true</enabled>
+    <userVisible>
+      <common>true</common>
+    </userVisible>
+    <dataPath xsi:type="form:DataPath">
+      <segments>Store</segments>
+    </dataPath>
+    <extendedTooltip>
+      <name>StoreExtendedTooltip</name>
+      <id>861</id>
+      <type>Label</type>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <extInfo xsi:type="form:LabelDecorationExtInfo">
+        <horizontalAlign>Left</horizontalAlign>
+      </extInfo>
+    </extendedTooltip>
+    <contextMenu>
+      <name>StoreContextMenu</name>
+      <id>860</id>
+      <autoFill>true</autoFill>
+    </contextMenu>
+    <type>InputField</type>
+    <editMode>Enter</editMode>
+    <showInHeader>true</showInHeader>
+    <headerHorizontalAlign>Left</headerHorizontalAlign>
+    <showInFooter>true</showInFooter>
+    <extInfo xsi:type="form:InputFieldExtInfo">
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <wrap>true</wrap>
+      <chooseType>true</chooseType>
+      <typeDomainEnabled>true</typeDomainEnabled>
+      <textEdit>true</textEdit>
+      <textSize>Normal</textSize>
+    </extInfo>
+  </items>
+  <autoCommandBar>
+    <name>ФормаКоманднаяПанель</name>
+    <id>-1</id>
+    <horizontalAlign>Left</horizontalAlign>
+  </autoCommandBar>
+  <handlers>
+    <event>NotificationProcessing</event>
+    <name>NotificationProcessing</name>
+  </handlers>
+  <handlers>
+    <event>OnOpen</event>
+    <name>OnOpen</name>
+  </handlers>
+  <handlers>
+    <event>OnCreateAtServer</event>
+    <name>OnCreateAtServer</name>
+  </handlers>
+  <windowOpeningMode>DontBlock</windowOpeningMode>
+  <saveWindowSettings>true</saveWindowSettings>
+  <autoUrl>true</autoUrl>
+  <group>Vertical</group>
+  <autoFillCheck>true</autoFillCheck>
+  <allowFormCustomize>true</allowFormCustomize>
+  <enabled>true</enabled>
+  <scalingMode>Compact</scalingMode>
+  <attributes>
+    <name>TextLine</name>
+    <title>
+      <key>de</key>
+      <value>Textzeile</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Metin satırı</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Text line</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Ligne de texte</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Текстовая строка</value>
+    </title>
+    <id>5</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers/>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>ItemsPickup</name>
+    <title>
+      <key>de</key>
+      <value>Produktauswahl</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Malzeme seç</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Items pickup</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Sélection des articles</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Подбор товара</value>
+    </title>
+    <id>7</id>
+    <valueType>
+      <types>DynamicList</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+    <extInfo xsi:type="form:DynamicListExtInfo">
+      <queryText>SELECT
+	Cat.Ref As Item
+FROM
+	Catalog.Items AS Cat
+WHERE
+	NOT Cat.DeletionMark</queryText>
+      <mainTable>Catalog.Items</mainTable>
+      <dynamicDataRead>true</dynamicDataRead>
+      <autoFillAvailableFields>true</autoFillAvailableFields>
+      <customQuery>true</customQuery>
+      <autoSaveUserSettings>true</autoSaveUserSettings>
+      <getInvisibleFieldPresentations>true</getInvisibleFieldPresentations>
+    </extInfo>
+  </attributes>
+  <attributes>
+    <name>CurrentPriceType</name>
+    <title>
+      <key>de</key>
+      <value>Aktueller Preistyp</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Geçerli fiyat tipi</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Current price type</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Type de prix actuel</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Текущий вид цены</value>
+    </title>
+    <id>9</id>
+    <valueType>
+      <types>CatalogRef.PriceTypes</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>Object</name>
+    <title>
+      <key>de</key>
+      <value>Objekt</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Obje</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Object</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Objet</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Объект</value>
+    </title>
+    <id>10</id>
+    <valueType>
+      <types>DocumentObject.RetailSalesReceipt</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+    <notDefaultUseAlwaysAttributes xsi:type="form:DataPath">
+      <segments>Object.RegisterRecords</segments>
+    </notDefaultUseAlwaysAttributes>
+    <main>true</main>
+    <additionalColumns>
+      <tablePath xsi:type="form:DataPath">
+        <segments>Object.Currencies</segments>
+      </tablePath>
+      <columns>
+        <name>RatePresentation</name>
+        <title>
+          <key>de</key>
+          <value>Kurspräsentation</value>
+        </title>
+        <title>
+          <key>tr</key>
+          <value>Kur görüntüleme</value>
+        </title>
+        <title>
+          <key>en</key>
+          <value>Rate presentation</value>
+        </title>
+        <title>
+          <key>fr</key>
+          <value>Présentation du taux</value>
+        </title>
+        <title>
+          <key>ru</key>
+          <value>Представление курса</value>
+        </title>
+        <id>166</id>
+        <valueType>
+          <types>DefinedType.typeCurrencyRate</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>IsVisible</name>
+        <title>
+          <key>de</key>
+          <value>Ist sichtbar</value>
+        </title>
+        <title>
+          <key>tr</key>
+          <value>Görünür</value>
+        </title>
+        <title>
+          <key>en</key>
+          <value>Is visible</value>
+        </title>
+        <title>
+          <key>fr</key>
+          <value>Visible</value>
+        </title>
+        <title>
+          <key>ru</key>
+          <value>Видимый</value>
+        </title>
+        <id>167</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+    </additionalColumns>
+    <additionalColumns>
+      <tablePath xsi:type="form:DataPath">
+        <segments>Object.ItemList</segments>
+      </tablePath>
+      <columns>
+        <name>Item</name>
+        <title>
+          <key>de</key>
+          <value>Produkt</value>
+        </title>
+        <title>
+          <key>tr</key>
+          <value>Malzeme</value>
+        </title>
+        <title>
+          <key>en</key>
+          <value>Item</value>
+        </title>
+        <title>
+          <key>fr</key>
+          <value>Article</value>
+        </title>
+        <title>
+          <key>ru</key>
+          <value>Номенклатура</value>
+        </title>
+        <id>26</id>
+        <valueType>
+          <types>CatalogRef.Items</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>Info</name>
+        <title>
+          <key>de</key>
+          <value>Information</value>
+        </title>
+        <title>
+          <key>tr</key>
+          <value>Bilgi</value>
+        </title>
+        <title>
+          <key>en</key>
+          <value>Info</value>
+        </title>
+        <title>
+          <key>fr</key>
+          <value>Informations</value>
+        </title>
+        <title>
+          <key>ru</key>
+          <value>Информация</value>
+        </title>
+        <id>27</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>PIcture</name>
+        <id>28</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>SerialLotNumbersPresentation</name>
+        <title>
+          <key>en</key>
+          <value>Serial lot numbers presentation</value>
+        </title>
+        <title>
+          <key>tr</key>
+          <value>Seri lot numara görünümü</value>
+        </title>
+        <title>
+          <key>ru</key>
+          <value>Представление серий номенклатуры</value>
+        </title>
+        <id>40</id>
+        <valueType>
+          <types>ValueList</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>UseSerialLotNumber</name>
+        <title>
+          <key>fr</key>
+          <value>Utiliser numéro de série/lot</value>
+        </title>
+        <title>
+          <key>en</key>
+          <value>Use serial lot number</value>
+        </title>
+        <title>
+          <key>tr</key>
+          <value>Seri/lot numaraları kullan</value>
+        </title>
+        <title>
+          <key>ru</key>
+          <value>Ведется учет по сериям номенклатуры</value>
+        </title>
+        <id>41</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>SerialLotNumberIsFilling</name>
+        <title>
+          <key>en</key>
+          <value>Serial lot number is filling</value>
+        </title>
+        <title>
+          <key>tr</key>
+          <value>Seri lot numaralar dolduruluyor</value>
+        </title>
+        <title>
+          <key>ru</key>
+          <value>Номер серии заполнен</value>
+        </title>
+        <id>42</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>IsExternalLinked</name>
+        <title>
+          <key>ru</key>
+          <value>Внешняя ссылка</value>
+        </title>
+        <title>
+          <key>en</key>
+          <value>Is external linked</value>
+        </title>
+        <id>172</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>IsInternalLinked</name>
+        <title>
+          <key>ru</key>
+          <value>Внутренняя ссылка</value>
+        </title>
+        <title>
+          <key>en</key>
+          <value>Is internal linked</value>
+        </title>
+        <id>173</id>
+        <valueType>
+          <types>Boolean</types>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>ExternalLinks</name>
+        <title>
+          <key>ru</key>
+          <value>Внешние ссылки</value>
+        </title>
+        <title>
+          <key>en</key>
+          <value>External links</value>
+        </title>
+        <id>174</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+      <columns>
+        <name>InternalLinks</name>
+        <title>
+          <key>ru</key>
+          <value>Внутренние ссылки</value>
+        </title>
+        <title>
+          <key>en</key>
+          <value>Internal links</value>
+        </title>
+        <id>175</id>
+        <valueType>
+          <types>String</types>
+          <stringQualifiers/>
+        </valueType>
+        <view>
+          <common>true</common>
+        </view>
+        <edit>
+          <common>true</common>
+        </edit>
+      </columns>
+    </additionalColumns>
+  </attributes>
+  <attributes>
+    <name>PriceType</name>
+    <title>
+      <key>de</key>
+      <value>Preistyp</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Fiyat tipi</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Price type</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Type de prix</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Вид цены</value>
+    </title>
+    <id>13</id>
+    <valueType>
+      <types>CatalogRef.PriceTypes</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>CurrentAgreement</name>
+    <title>
+      <key>de</key>
+      <value>Aktuelle Vereinbarung</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Geçerli sözleşme</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Current agreement</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Accord actuel</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Текущее соглашение</value>
+    </title>
+    <id>15</id>
+    <valueType>
+      <types>CatalogRef.Agreements</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>CurrentDate</name>
+    <title>
+      <key>de</key>
+      <value>Aktuelles Datum</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Geçerli tarhi</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Current date</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Date actuelle</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Текущая дата</value>
+    </title>
+    <id>16</id>
+    <valueType>
+      <types>Date</types>
+      <dateQualifiers/>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>CurrentDeliveryDate</name>
+    <title>
+      <key>de</key>
+      <value>Aktuelles Lieferdatum</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Geçerli teslimat tarihi</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Current delivery date</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Date actuelle de livraison</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Текущая дата выполнения</value>
+    </title>
+    <id>17</id>
+    <valueType>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>CurrentPartner</name>
+    <title>
+      <key>de</key>
+      <value>Aktueller Geschäftspartner</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Geçerli cari hesap</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Current partner</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Partenaire actuel</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Текущий партнер</value>
+    </title>
+    <id>18</id>
+    <valueType>
+      <types>CatalogRef.Partners</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>CurrentStore</name>
+    <title>
+      <key>de</key>
+      <value>Aktuelles Lager</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Geçerli depo</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Current store</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Entrepôt actuel</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Текущий склад</value>
+    </title>
+    <id>20</id>
+    <valueType>
+      <types>CatalogRef.Stores</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>DeliveryDate</name>
+    <title>
+      <key>de</key>
+      <value>Lieferdatum</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Teslim tarihi</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Delivery date</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Date de livraison</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Дата выполнения</value>
+    </title>
+    <id>21</id>
+    <valueType>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>Store</name>
+    <title>
+      <key>de</key>
+      <value>Lager</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Depo</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Store</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Entrepôt</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Склад</value>
+    </title>
+    <id>22</id>
+    <valueType>
+      <types>CatalogRef.Stores</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>Description</name>
+    <title>
+      <key>de</key>
+      <value>Beschreibung</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Tanım</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Description</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Description</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </title>
+    <id>23</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers/>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>StoreBeforeChange</name>
+    <title>
+      <key>de</key>
+      <value>Lager</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Depo</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Store</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Entrepôt</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Склад</value>
+    </title>
+    <id>24</id>
+    <valueType>
+      <types>CatalogRef.Stores</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>TaxAndOffersCalculated</name>
+    <title>
+      <key>de</key>
+      <value>Berechnete Steuer und Angebote</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Vergi ve ıskonto hesaplandı</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Tax and offers calculated</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Taxes et offres calculées</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Налоги и специальные предложения рассчитаны</value>
+    </title>
+    <id>29</id>
+    <valueType>
+      <types>Boolean</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>DetailedInformation</name>
+    <title>
+      <key>de</key>
+      <value>Ausführliche Informationen</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Detaylı bilgi</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Detailed information</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Informations détaillées</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Подробная информация</value>
+    </title>
+    <id>32</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers/>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>ItemKeysPickup</name>
+    <title>
+      <key>de</key>
+      <value>Artikelvariantenauswahl</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Varyant seç</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Item keys pickup</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Sélection des clés d'article</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Подбор характеристик</value>
+    </title>
+    <id>33</id>
+    <valueType>
+      <types>ValueTable</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+    <columns>
+      <name>Ref</name>
+      <title>
+        <key>de</key>
+        <value>Verweis</value>
+      </title>
+      <title>
+        <key>tr</key>
+        <value>REf</value>
+      </title>
+      <title>
+        <key>en</key>
+        <value>Ref</value>
+      </title>
+      <title>
+        <key>fr</key>
+        <value>Réf</value>
+      </title>
+      <title>
+        <key>ru</key>
+        <value>Ссылка</value>
+      </title>
+      <id>34</id>
+      <valueType>
+        <types>CatalogRef.ItemKeys</types>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+    <columns>
+      <name>Presentation</name>
+      <title>
+        <key>de</key>
+        <value>Präsentation</value>
+      </title>
+      <title>
+        <key>tr</key>
+        <value>Görünüm</value>
+      </title>
+      <title>
+        <key>en</key>
+        <value>Presentation</value>
+      </title>
+      <title>
+        <key>fr</key>
+        <value>Présentation</value>
+      </title>
+      <title>
+        <key>ru</key>
+        <value>Представление</value>
+      </title>
+      <id>35</id>
+      <valueType>
+        <types>String</types>
+        <stringQualifiers>
+          <length>64</length>
+        </stringQualifiers>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+  </attributes>
+  <attributes>
+    <name>ItemPicture</name>
+    <title>
+      <key>de</key>
+      <value>Produktbild</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Malzeme resimi</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Item picture</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Image d'article</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Картинка номенклатуры</value>
+    </title>
+    <id>36</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers/>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>HTMLDate</name>
+    <title>
+      <key>en</key>
+      <value>HTMLDate</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>HTML tarih</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>HTMLДата</value>
+    </title>
+    <id>37</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers/>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>HTMLTextTemplate</name>
+    <title>
+      <key>en</key>
+      <value>HTML text template</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>HTML metin şablonu</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Текстовый шаблон HTML</value>
+    </title>
+    <id>38</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers/>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>SerialLotNumbersTree</name>
+    <title>
+      <key>en</key>
+      <value>Serial lot numbers tree</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Seri lot numara ağacı</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Дерево серий номенклатуры</value>
+    </title>
+    <id>39</id>
+    <valueType>
+      <types>ValueTree</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+    <columns>
+      <name>Key</name>
+      <title>
+        <key>de</key>
+        <value>Variante</value>
+      </title>
+      <title>
+        <key>tr</key>
+        <value>Anahtar</value>
+      </title>
+      <title>
+        <key>en</key>
+        <value>Key</value>
+      </title>
+      <title>
+        <key>fr</key>
+        <value>Clé</value>
+      </title>
+      <title>
+        <key>ru</key>
+        <value>Ключ</value>
+      </title>
+      <id>157</id>
+      <valueType>
+        <types>DefinedType.typeRowID</types>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+    <columns>
+      <name>Item</name>
+      <title>
+        <key>de</key>
+        <value>Produkt</value>
+      </title>
+      <title>
+        <key>tr</key>
+        <value>Malzeme</value>
+      </title>
+      <title>
+        <key>en</key>
+        <value>Item</value>
+      </title>
+      <title>
+        <key>fr</key>
+        <value>Article</value>
+      </title>
+      <title>
+        <key>ru</key>
+        <value>Номенклатура</value>
+      </title>
+      <id>158</id>
+      <valueType>
+        <types>CatalogRef.Items</types>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+    <columns>
+      <name>ItemKey</name>
+      <title>
+        <key>de</key>
+        <value>Artikelvariante</value>
+      </title>
+      <title>
+        <key>tr</key>
+        <value>Varyant</value>
+      </title>
+      <title>
+        <key>en</key>
+        <value>Item key</value>
+      </title>
+      <title>
+        <key>fr</key>
+        <value>Clé d'article</value>
+      </title>
+      <title>
+        <key>ru</key>
+        <value>Характеристика</value>
+      </title>
+      <id>159</id>
+      <valueType>
+        <types>CatalogRef.ItemKeys</types>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+    <columns>
+      <name>SerialLotNumber</name>
+      <title>
+        <key>fr</key>
+        <value>Numéro de série/lot</value>
+      </title>
+      <title>
+        <key>en</key>
+        <value>Serial lot number</value>
+      </title>
+      <title>
+        <key>tr</key>
+        <value>Seri lot numaraları</value>
+      </title>
+      <title>
+        <key>ru</key>
+        <value>Серия номенклатуры</value>
+      </title>
+      <id>160</id>
+      <valueType>
+        <types>CatalogRef.SerialLotNumbers</types>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+    <columns>
+      <name>Quantity</name>
+      <title>
+        <key>de</key>
+        <value>Erwartete Anzahl</value>
+      </title>
+      <title>
+        <key>tr</key>
+        <value>Miktar</value>
+      </title>
+      <title>
+        <key>en</key>
+        <value>Quantity</value>
+      </title>
+      <title>
+        <key>fr</key>
+        <value>Quantité</value>
+      </title>
+      <title>
+        <key>ru</key>
+        <value>Количество</value>
+      </title>
+      <id>161</id>
+      <valueType>
+        <types>DefinedType.typeQuantity</types>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+    <columns>
+      <name>Level</name>
+      <title>
+        <key>de</key>
+        <value>Ebene</value>
+      </title>
+      <title>
+        <key>tr</key>
+        <value>Seviye</value>
+      </title>
+      <title>
+        <key>en</key>
+        <value>Level</value>
+      </title>
+      <title>
+        <key>fr</key>
+        <value>Niveau</value>
+      </title>
+      <title>
+        <key>ru</key>
+        <value>Уровень</value>
+      </title>
+      <id>162</id>
+      <valueType>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+        </numberQualifiers>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+    <columns>
+      <name>ItemKeyQuantity</name>
+      <title>
+        <key>en</key>
+        <value>Item key quantity</value>
+      </title>
+      <title>
+        <key>tr</key>
+        <value>Varyant adet</value>
+      </title>
+      <title>
+        <key>ru</key>
+        <value>Количество характеристики</value>
+      </title>
+      <id>165</id>
+      <valueType>
+        <types>DefinedType.typeQuantity</types>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+  </attributes>
+  <attributes>
+    <name>Workstation</name>
+    <title>
+      <key>de</key>
+      <value>Arbeitsstation</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Çalışma yeri</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Workstation</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Station de travail</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Рабочее место</value>
+    </title>
+    <id>168</id>
+    <valueType>
+      <types>CatalogRef.Workstations</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>ExternalLinkedDocs</name>
+    <title>
+      <key>ru</key>
+      <value>Документы, связанные с внешними ссылками</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>External linked docs</value>
+    </title>
+    <id>169</id>
+    <valueType>
+      <types>ValueList</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+    <extInfo xsi:type="form:ValueListExtInfo">
+      <itemValueType/>
+    </extInfo>
+  </attributes>
+  <attributes>
+    <name>InternalLinkedDocs</name>
+    <title>
+      <key>ru</key>
+      <value>Документы, связанные с внутренними ссылками</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Internal linked docs</value>
+    </title>
+    <id>170</id>
+    <valueType>
+      <types>ValueList</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+    <extInfo xsi:type="form:ValueListExtInfo">
+      <itemValueType/>
+    </extInfo>
+  </attributes>
+  <attributes>
+    <name>LockedFields</name>
+    <title>
+      <key>ru</key>
+      <value>Заблокированные поля</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Locked fields</value>
+    </title>
+    <id>171</id>
+    <valueType>
+      <types>ValueList</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+    <extInfo xsi:type="form:ValueListExtInfo">
+      <itemValueType/>
+    </extInfo>
+  </attributes>
+  <formCommands>
+    <name>qPayment</name>
+    <title>
+      <key>en</key>
+      <value>Payment (+)</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Ödeme (+)</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Оплата (+)</value>
+    </title>
+    <id>5</id>
+    <toolTip>
+      <key>de</key>
+      <value>Zahlung</value>
+    </toolTip>
+    <toolTip>
+      <key>tr</key>
+      <value>Ödeme</value>
+    </toolTip>
+    <toolTip>
+      <key>en</key>
+      <value>Payment</value>
+    </toolTip>
+    <toolTip>
+      <key>fr</key>
+      <value>Paiement</value>
+    </toolTip>
+    <toolTip>
+      <key>ru</key>
+      <value>Оплата</value>
+    </toolTip>
+    <use>
+      <common>true</common>
+    </use>
+    <shortcut>Num +</shortcut>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>qPayment</name>
+      </handler>
+    </action>
+    <currentRowUse>Auto</currentRowUse>
+    <selectedRowsUse>Auto</selectedRowsUse>
+  </formCommands>
+  <formCommands>
+    <name>ShowPictures</name>
+    <title>
+      <key>de</key>
+      <value>Bilder anzeigen</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Resimleri göster</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Show pictures</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Afficher les images</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Показывать картинки</value>
+    </title>
+    <id>6</id>
+    <toolTip>
+      <key>de</key>
+      <value>Bilder anzeigen</value>
+    </toolTip>
+    <toolTip>
+      <key>tr</key>
+      <value>Resimleri göster</value>
+    </toolTip>
+    <toolTip>
+      <key>en</key>
+      <value>Show pictures</value>
+    </toolTip>
+    <toolTip>
+      <key>fr</key>
+      <value>Afficher les images</value>
+    </toolTip>
+    <toolTip>
+      <key>ru</key>
+      <value>Показывать картинки</value>
+    </toolTip>
+    <use>
+      <common>true</common>
+    </use>
+    <picture xsi:type="core:PictureRef">
+      <picture>CommonPicture.EmptyPicture</picture>
+    </picture>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>ShowPictures</name>
+      </handler>
+    </action>
+    <currentRowUse>Auto</currentRowUse>
+    <selectedRowsUse>Auto</selectedRowsUse>
+  </formCommands>
+  <formCommands>
+    <name>ShowItems</name>
+    <title>
+      <key>en</key>
+      <value>Show
+items</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Ürün
+seç</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Товары
+</value>
+    </title>
+    <id>8</id>
+    <toolTip>
+      <key>de</key>
+      <value>Produkte anzeigen</value>
+    </toolTip>
+    <toolTip>
+      <key>tr</key>
+      <value>Malzemeleri göster</value>
+    </toolTip>
+    <toolTip>
+      <key>en</key>
+      <value>Show items</value>
+    </toolTip>
+    <toolTip>
+      <key>fr</key>
+      <value>Afficher les articles</value>
+    </toolTip>
+    <toolTip>
+      <key>ru</key>
+      <value>Показать товары</value>
+    </toolTip>
+    <use>
+      <common>true</common>
+    </use>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>ShowItems</name>
+      </handler>
+    </action>
+    <representation>Text</representation>
+    <currentRowUse>Auto</currentRowUse>
+    <selectedRowsUse>Auto</selectedRowsUse>
+  </formCommands>
+  <formCommands>
+    <name>OpenPickupItems</name>
+    <title>
+      <key>de</key>
+      <value>Auswahl</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Seç</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Pickup</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Sélection</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Подбор товара</value>
+    </title>
+    <id>9</id>
+    <use>
+      <common>true</common>
+    </use>
+    <picture xsi:type="core:PictureRef">
+      <picture>CommonPicture.ItemKeyPicture</picture>
+    </picture>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>OpenPickupItems</name>
+      </handler>
+    </action>
+    <currentRowUse>Auto</currentRowUse>
+    <selectedRowsUse>Auto</selectedRowsUse>
+  </formCommands>
+  <formCommands>
+    <name>SearchByBarcode</name>
+    <title>
+      <key>en</key>
+      <value>Search by
+barcode (F7)</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Barkod
+bul (F7)</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Поиск по
+ШК (F7)</value>
+    </title>
+    <id>10</id>
+    <use>
+      <common>true</common>
+    </use>
+    <shortcut>F7</shortcut>
+    <picture xsi:type="core:PictureRef">
+      <picture>CommonPicture.Barcode</picture>
+    </picture>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>SearchByBarcode</name>
+      </handler>
+    </action>
+    <representation>Text</representation>
+    <currentRowUse>Auto</currentRowUse>
+    <selectedRowsUse>Auto</selectedRowsUse>
+  </formCommands>
+  <formCommands>
+    <name>DocReturn</name>
+    <title>
+      <key>en</key>
+      <value>Return</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>İade</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Возврат</value>
+    </title>
+    <id>11</id>
+    <use>
+      <common>true</common>
+    </use>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>DocReturn</name>
+      </handler>
+    </action>
+    <currentRowUse>Auto</currentRowUse>
+    <selectedRowsUse>Auto</selectedRowsUse>
+  </formCommands>
+  <formCommands>
+    <name>ChangeCashier</name>
+    <title>
+      <key>de</key>
+      <value>Kassierer
+ändern</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Kasiyer
+değiştir</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Change
+cashier</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Changer
+ le caissier</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Изменить
+кассира</value>
+    </title>
+    <id>12</id>
+    <use>
+      <common>true</common>
+    </use>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>ChangeCashier</name>
+      </handler>
+    </action>
+    <currentRowUse>Auto</currentRowUse>
+    <selectedRowsUse>Auto</selectedRowsUse>
+  </formCommands>
+  <formCommands>
+    <name>CancelReceipt</name>
+    <title>
+      <key>de</key>
+      <value>Beleg
+stornieren</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Fişi
+iptal et</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Cancel
+receipt</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Annuler 
+ le ticket de caisse</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Отменить
+чек</value>
+    </title>
+    <id>13</id>
+    <use>
+      <common>true</common>
+    </use>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>CancelReceipt</name>
+      </handler>
+    </action>
+    <currentRowUse>Auto</currentRowUse>
+    <selectedRowsUse>Auto</selectedRowsUse>
+  </formCommands>
+  <formCommands>
+    <name>CalculateOffers</name>
+    <title>
+      <key>de</key>
+      <value>Angebote
+berechnen</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>İndirim
+hesapla</value>
+    </title>
+    <title>
+      <key>en</key>
+      <value>Calculate
+offers</value>
+    </title>
+    <title>
+      <key>fr</key>
+      <value>Calculer
+ les offres</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Расчет
+специальных предложений</value>
+    </title>
+    <id>14</id>
+    <use>
+      <common>true</common>
+    </use>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>CalculateOffers</name>
+      </handler>
+    </action>
+    <currentRowUse>Auto</currentRowUse>
+    <selectedRowsUse>Auto</selectedRowsUse>
+  </formCommands>
+  <formCommands>
+    <name>PrintReceipt</name>
+    <title>
+      <key>en</key>
+      <value>Print last
+receipt</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Son fişi
+yazdır</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Печать
+чека</value>
+    </title>
+    <id>15</id>
+    <use>
+      <common>true</common>
+    </use>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>PrintReceipt</name>
+      </handler>
+    </action>
+    <currentRowUse>Auto</currentRowUse>
+    <selectedRowsUse>Auto</selectedRowsUse>
+  </formCommands>
+  <formCommands>
+    <name>CloseButton</name>
+    <title>
+      <key>en</key>
+      <value>Exit</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Çıkış</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Выход</value>
+    </title>
+    <id>16</id>
+    <use>
+      <common>true</common>
+    </use>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>CloseButton</name>
+      </handler>
+    </action>
+    <currentRowUse>Auto</currentRowUse>
+    <selectedRowsUse>Auto</selectedRowsUse>
+  </formCommands>
+  <formCommands>
+    <name>SearchCustomer</name>
+    <title>
+      <key>en</key>
+      <value>Search
+customer</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Müşteri
+bul</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Клиенты
+</value>
+    </title>
+    <id>18</id>
+    <use>
+      <common>true</common>
+    </use>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>SearchCustomer</name>
+      </handler>
+    </action>
+    <currentRowUse>Auto</currentRowUse>
+    <selectedRowsUse>Auto</selectedRowsUse>
+  </formCommands>
+  <formCommands>
+    <name>ClearRetailCustomer</name>
+    <title>
+      <key>en</key>
+      <value>Clear retail customer</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Perakende müşteriyi temizle</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Очистка розничного покупателя</value>
+    </title>
+    <id>19</id>
+    <use>
+      <common>true</common>
+    </use>
+    <picture xsi:type="core:PictureRef">
+      <picture>StdPicture.Close</picture>
+    </picture>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>ClearRetailCustomer</name>
+      </handler>
+    </action>
+    <representation>Picture</representation>
+    <currentRowUse>Auto</currentRowUse>
+    <selectedRowsUse>Auto</selectedRowsUse>
+  </formCommands>
+  <formCommands>
+    <name>SetSpecialOffersAtRow</name>
+    <title>
+      <key>en</key>
+      <value>Discount
+current row</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Satır
+Iskonto</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Скидка
+на строку</value>
+    </title>
+    <id>20</id>
+    <use>
+      <common>true</common>
+    </use>
+    <picture xsi:type="core:PictureRef">
+      <picture>CommonPicture.SpecialOffer</picture>
+    </picture>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>SetSpecialOffersAtRow</name>
+      </handler>
+    </action>
+    <representation>Text</representation>
+    <currentRowUse>Auto</currentRowUse>
+    <selectedRowsUse>Auto</selectedRowsUse>
+  </formCommands>
+  <formCommands>
+    <name>SetSpecialOffers</name>
+    <title>
+      <key>en</key>
+      <value>Discount
+document</value>
+    </title>
+    <title>
+      <key>tr</key>
+      <value>Evrak
+Iskonto</value>
+    </title>
+    <title>
+      <key>ru</key>
+      <value>Скидка
+на документ</value>
+    </title>
+    <id>21</id>
+    <use>
+      <common>true</common>
+    </use>
+    <picture xsi:type="core:PictureRef">
+      <picture>CommonPicture.SpecialOffer</picture>
+    </picture>
+    <action xsi:type="form:FormCommandHandlerContainer">
+      <handler>
+        <name>SetSpecialOffers</name>
+      </handler>
+    </action>
+    <representation>Text</representation>
+    <currentRowUse>Auto</currentRowUse>
+    <selectedRowsUse>Auto</selectedRowsUse>
+  </formCommands>
+  <commandInterface>
+    <navigationPanel/>
+    <commandBar/>
+  </commandInterface>
+  <extInfo xsi:type="form:DocumentFormExtInfo">
+    <repostOnWrite>true</repostOnWrite>
+  </extInfo>
+</form:Form>

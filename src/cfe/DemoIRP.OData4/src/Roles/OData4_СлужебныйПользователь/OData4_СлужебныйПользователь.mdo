@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2cc4d691-ac99-437b-8416-25e8f1ab43a4">
+  <name>OData4_СлужебныйПользователь</name>
+  <synonym>
+    <key>ru</key>
+    <value>Служебный пользователь OData4 (odatat)</value>
+  </synonym>
+</mdclass:Role>
