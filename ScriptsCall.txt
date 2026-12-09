@@ -1,6 +1,6 @@
-EDT to XML:
-oscript .ci/scripts/build/edt-export.os --src src/cf/DemoIRP --xml build/xml/DemoIRP --workspace build/edt_WS/DemoIRP --edt-cli "C:/Users/1dema/AppData/Local/1C/1cedtstart/installations/1C_EDT (Lite) 2026.2/1cedt/1cedtcli.exe"
-oscript .ci/scripts/build/edt-export.os --src src/cfe/DemoIRP.OData4 --xml build/xml/DemoIRP.OData4 --workspace build/edt_WS/DemoIRP.OData4 --edt-cli "C:/Users/1dema/AppData/Local/1C/1cedtstart/installations/1C_EDT (Lite) 2026.2/1cedt/1cedtcli.exe"
+EDT to XML (Конфигурация/расширение):
+oscript .ci/scripts/build/edt-to-xml.os --src src/cf/DemoIRP --xml build/xml/DemoIRP --workspace build/edt_WS/DemoIRP --edt-cli "C:/Users/1dema/AppData/Local/1C/1cedtstart/installations/1C_EDT (Lite) 2026.2/1cedt/1cedtcli.exe"
+oscript .ci/scripts/build/edt-to-xml.os --src src/cfe/DemoIRP.OData4 --xml build/xml/DemoIRP.OData4 --workspace build/edt_WS/DemoIRP.OData4 --edt-cli "C:/Users/1dema/AppData/Local/1C/1cedtstart/installations/1C_EDT (Lite) 2026.2/1cedt/1cedtcli.exe"
 
 XML to CF/CFE:
 oscript .ci/scripts/build/compile-cf.os `
@@ -21,6 +21,14 @@ oscript .ci/scripts/build/compile-cfe.os `
   --db-user "Admin" `
   --extension "OData4"
   
- Блокировка сеансов:
-  oscript .ci/scripts/deploy/cluster/sessions-lock.os `
+ Блокировка сеансов: (Должно заработать после MR https://github.com/vanessa-opensource/vanessa-runner/pull/778/changes/648366d5140e92ce324601db5ea7e7850d6f7412)
+oscript .ci/scripts/deploy/cluster/session-lock.os --action lock --ras "localhost:1545" --db-name UTAP_WhiteGroup --cluster-admin Admin --cluster-pwd Admin --uccode MySecretCode --denied-message "База закрыта на обслуживание"
 
+Убить сеансы:
+oscript .ci/scripts/deploy/cluster/session-kill.os --ras localhost:1545 --db-name UTAP_WhiteGroup --cluster-admin Admin --cluster-pwd Admin
+
+Заблокировать регламентные задания:
+oscript .ci/scripts/deploy/cluster/jobs.os --action lock --ras localhost:1545 --db-name UTAP_WhiteGroup --cluster-admin Admin --cluster-pwd Admin --db-user User --db-pwd User
+
+Обновить конфигурацию БД:
+oscript .ci/scripts/deploy/update-db.os --ibconnection "/FD:\Работа\Для курсов\Базы 1С\DemoIRP" --db-user Admin
